@@ -1,8 +1,8 @@
 // The map page. CONFIG (public/configs/seasonN.js) is a global.
 import L from "leaflet";
+import { HERMITS, facesIn, hermitIcon, hermitsIn, iconFor } from "./hermits.js";
 
 const SEASON = Number(document.body.dataset.season);
-const HERMITS = { bdubs: "Bdubs", beef: "Beef", biffa: "Biffa", cleo: "Cleo", cub: "Cub", doc: "Doc", etho: "Etho", false: "False", gemini: "Gem", grian: "Grian", hypno: "Hypno", ijevin: "Jevin", impulse: "Impulse", iskall: "Iskall", jessassin: "Jessassin", joe: "Joe", joel: "Joel", keralis: "Keralis", mumbo: "Mumbo", pearl: "Pearl", python: "Python", rendog: "Ren", scar: "Scar", skizz: "Skizz", stress: "Stress", tango: "Tango", tfc: "TFC", topmass: "Topmass", wels: "Wels", xb: "xB", xisuma: "Xisuma", zedaph: "Zedaph", zueljin: "Zueljin" };
 const WORLDS = { world: "Overworld", nether: "Nether", end: "End" };
 const BLOCK = 12; // pixels per block at max zoom, in both renders
 const SEA = 64;
@@ -14,7 +14,10 @@ const ISO_SHIFT = SEASON >= 9 ? [1128, 740] : [0, -12];
 
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-const face = (icon) => `<img src="/icons/${esc(icon)}" alt="" loading="lazy" decoding="async">`;
+const face = (icon) => {
+	const all = facesIn(icon);
+	return `<span class="face faces${all.length}">${all.map((file) => `<img src="/icons/${esc(file)}" alt="" loading="lazy" decoding="async">`).join("")}</span>`;
+};
 const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
 
 let view, tiles;
@@ -132,7 +135,6 @@ const matches = (m) =>
 	m.world === conf().world && (m.draft || (!hidden.has(m.group) && (!hermit || m.hermits.includes(hermit)) &&
 	`${m.title} ${m.hermits.map((h) => HERMITS[h]).join(" ")} ${m.groupName}`.toLowerCase().includes(query.trim().toLowerCase())));
 
-const hermitsIn = (icon) => icon.replace(/2?\.png$/, "").split("-").filter((h) => Object.hasOwn(HERMITS, h));
 const hydrate = (m) => ({ ...m, hermits: hermitsIn(m.icon), groupName: groups.find((g) => g.id === m.group)?.name || m.group });
 
 function readSeason(data) {
@@ -206,8 +208,6 @@ function select(m) {
 
 /* ---------- Adding markers ---------- */
 
-const hermitIcon = (id) => (SEASON >= 10 && ["bdubs", "cub"].includes(id) ? `${id}2.png` : `${id}.png`);
-
 function startAdding(fix = null) {
 	selected = null;
 	browsing = false;
@@ -237,9 +237,11 @@ function addDraft(change) {
 }
 
 function saveDraft(form) {
-	const f = new FormData(form), title = f.get("title").trim(), id = f.get("hermit");
+	const f = new FormData(form), title = f.get("title").trim();
 	if (!title) return;
-	const icon = id === "keep" ? fixing.icon : id ? hermitIcon(id) : "poi.png";
+	const picked = iconFor(f.getAll("hermit"), SEASON);
+	// Same hermits as before: keep the icon, which may be a special one or another season's face.
+	const icon = fixing && picked === iconFor(fixing.hermits, SEASON) ? fixing.icon : picked;
 	const marker = { group: f.get("group"), world: conf().world, title, pos: [...spot, Number(f.get("y"))], icon };
 	addDraft(fixing ? { action: "edit", id: fixing.id, marker } : { action: "add", marker });
 }
@@ -354,7 +356,7 @@ function renderSearch() {
 		for (const m of here) for (const h of m.hermits) count[h] = (count[h] || 0) + 1;
 		const heads = Object.keys(count).sort((a, b) => count[b] - count[a] || a.localeCompare(b));
 		box.innerHTML = `
-			${heads.length ? `<div class="heads" role="group" aria-label="Hermits">${heads.map((h) => { const name = `${HERMITS[h]}, ${plural(count[h], "place")}`; return `<button data-act="hermit:${h}" aria-pressed="${hermit === h}" title="${name}" aria-label="${name}">${face(hermitIcon(h))}</button>`; }).join("")}</div>` : ""}
+			${heads.length ? `<div class="heads" role="group" aria-label="Hermits">${heads.map((h) => { const name = `${HERMITS[h]}, ${plural(count[h], "place")}`; return `<button data-act="hermit:${h}" aria-pressed="${hermit === h}" title="${name}" aria-label="${name}">${face(hermitIcon(h, SEASON))}</button>`; }).join("")}</div>` : ""}
 			<div class="chips" role="group" aria-label="Categories">${groups.map((g) => toggle(`group:${g.id}`, !hidden.has(g.id), `${esc(g.name)}<span>${here.filter((m) => m.group === g.id).length}</span>`)).join("")}</div>
 			<div class="n"><span>${plural(found.length, "place")}${hermit ? ` by ${HERMITS[hermit]}` : ""}</span>${clear}</div>
 			<ul>${found.map((m) => `<li>${placeRow(m, m.groupName)}</li>`).join("")}</ul>`;
@@ -412,6 +414,10 @@ function renderControls() {
 }
 
 const options = (list, chosen) => list.map(([value, label]) => `<option value="${esc(value)}"${value === chosen ? " selected" : ""}>${esc(label)}</option>`).join("");
+const hermitMenu = (label, i) => {
+	const none = i ? "No one else" : fixing && !fixing.hermits.length ? "Keep current icon" : "No hermit";
+	return `<select name="hermit" aria-label="${label}">${options([["", none], ...Object.entries(HERMITS)], fixing?.hermits[i])}</select>`;
+};
 const describe = (m) => `${m.title}, ${groups.find((g) => g.id === m.group)?.name || m.group}, X ${m.pos[0]} Y ${m.pos[2]} Z ${m.pos[1]}`;
 
 function reviewBody() {
@@ -440,9 +446,9 @@ function renderSheet() {
 			<div class="acts"><button class="btn" data-act="cancel">Cancel</button><button class="btn go" data-act="drop">Use this spot</button></div></div>`,
 		2: () => `<form id="draft"><div class="fields">
 			<label>Name<input name="title" required maxlength="100" autocomplete="off" value="${esc(fixing?.title || "")}"></label>
-			<label>Hermit<select name="hermit">${fixing ? `<option value="keep">${esc(fixing.hermits.map((h) => HERMITS[h]).join(" and ") || "Keep current icon")}</option>` : ""}<option value="">No hermit</option>${options(Object.entries(HERMITS))}</select></label>
 			<label>Category<select name="group">${options(groups.map((g) => [g.id, g.name]), fixing?.group)}</select></label>
-			<label>Height<input name="y" type="number" value="${fixing?.pos[2] ?? SEA}" min="-64" max="320" required></label></div>
+			<label>Height<input name="y" type="number" value="${fixing?.pos[2] ?? SEA}" min="-64" max="320" required></label>
+			<div class="hermits" role="group" aria-labelledby="hermits-label"><span id="hermits-label">Hermits</span><div>${["Hermit", "Second hermit", "Third hermit"].map(hermitMenu).join("")}</div></div></div>
 			<div class="acts">${fixing ? `<button class="btn gone" type="button" data-act="remove">It is gone, remove it</button>` : ""}<button class="btn" type="button" data-act="move">Move the spot</button><button class="btn go">Next</button></div></form>`,
 		3: () => me
 			? `<div class="line"><div><h2>${plural(n, "change")} ready</h2><p>Sending as ${esc(me.name)}. <button class="link" data-act="signout">Sign out</button></p>
