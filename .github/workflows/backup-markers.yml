@@ -1,0 +1,51 @@
+name: Back up markers
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: backup-markers
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Switch to the backup branch
+        run: |
+          if git ls-remote --exit-code origin refs/heads/backup-markers; then
+            git fetch origin backup-markers
+            git switch -c backup-markers FETCH_HEAD
+          else
+            git switch --orphan backup-markers
+          fi
+      - name: Copy the live files
+        run: |
+          cat > README.md <<'EOF'
+          # Marker backup
+
+          These files are a daily copy of the live markers, kept for history. Editing them does not change the map, and the next backup overwrites any edits.
+
+          - Live files: `https://hc-cdn-cf.dinip.pt/seasonN/markers.json`, for example [season 11](https://hc-cdn-cf.dinip.pt/season11/markers.json).
+          - To change a marker, use the [map](https://maps.hermitcraft.dinip.pt/).
+
+          The copies include the names of people who chose to be named. A name taken off the map disappears from the next copy, but stays in this branch's history.
+          EOF
+          for season in {1..11}; do
+            curl -fsS --retry 3 "https://hc-cdn-cf.dinip.pt/season$season/markers.json" -o "$RUNNER_TEMP/live.json"
+            # Stops the backup if the file is broken or empty.
+            jq -e '.markers | length > 0' "$RUNNER_TEMP/live.json" > /dev/null
+            cp "$RUNNER_TEMP/live.json" "season$season.json"
+          done
+      - name: Commit if something changed
+        run: |
+          git add README.md season*.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Back up markers"
+          git push origin backup-markers

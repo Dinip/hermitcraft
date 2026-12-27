@@ -1,0 +1,162 @@
+---
+import { getImage } from "astro:assets";
+import { seasons } from "../constants/seasons";
+import "leaflet/dist/leaflet.css";
+import "../styles/map.css";
+
+interface Props {
+	season: number;
+	home?: boolean;
+}
+
+const { season, home = false } = Astro.props;
+const site = "https://maps.hermitcraft.dinip.pt";
+const title = home ? "Hermitcraft Maps" : `Hermitcraft Season ${season} Map`;
+const description = home
+	? "3D and top-down maps of every Hermitcraft season, with marked bases, shops and minigames."
+	: `3D and top-down map of Hermitcraft season ${season}, with marked bases, shops and minigames.`;
+
+const images = import.meta.glob<{ default: ImageMetadata }>("../assets/seasons/*", { eager: true });
+const cover = (n: number) => images[`../assets/seasons/s${n}.png`].default;
+const strip = await Promise.all(
+	seasons.map(async (n) => ({ n, src: (await getImage({ src: cover(n), width: 480, format: "webp" })).src })),
+);
+const share = await getImage({ src: cover(season), width: 1200, format: "jpg" });
+const local = import.meta.env.DEV || !!import.meta.env.PUBLIC_LOCAL;
+// Cloudflare sets the branch name when it builds.
+const preview = !!import.meta.env.PUBLIC_PREVIEW || (process.env.CF_PAGES_BRANCH ?? "main") !== "main";
+// Straight from the bucket. Locally the bucket is emulated, so the API reads it.
+const markers = local ? `/api/markers/season${season}.json` : `https://hc-cdn-cf.dinip.pt/season${season}/markers.json`;
+const signin = local ? "discord,github,dev" : "discord,github";
+// Newest season is fresh copper, the first one is fully oxidised.
+const freshness = (n: number) => `${((n - 1) / (seasons.length - 1)) * 100}%`;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{title}</title>
+		<meta name="description" content={description} />
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content={home ? `${site}/` : `${site}/season${season}`} />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:image" content={site + share.src} />
+		<meta name="twitter:card" content="summary_large_image" />
+
+		<link rel="apple-touch-icon" sizes="180x180" href="/html/apple-touch-icon.png" />
+		<link rel="icon" type="image/png" sizes="32x32" href="/html/favicon-32x32.png" />
+		<link rel="icon" type="image/png" sizes="16x16" href="/html/favicon-16x16.png" />
+		<link rel="manifest" href="/html/site.webmanifest" />
+		<link rel="mask-icon" href="/html/safari-pinned-tab.svg" color="#5bbad5" />
+		<link rel="shortcut icon" href="/html/favicon.ico" />
+		<meta name="msapplication-TileColor" content="#da532c" />
+		<meta name="msapplication-config" content="/html/browserconfig.xml" />
+		<meta name="theme-color" content="#15191c" />
+		<meta name="generator" content={Astro.generator} />
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Archivo:wght@400;500;600&display=swap"
+		/>
+
+		{/* Local and preview visits do not count. */}
+		{!local && !preview && <Fragment>
+			<script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f1f72b59ec9648ca9f8e1039733839f9"}'></script>
+			{/* Keeps events until the script arrives, so a slow statistics server never holds up the map. */}
+			<script is:inline>window.plausible = window.plausible || function () { (plausible.q = plausible.q || []).push(arguments) }</script>
+			<script is:inline async data-domain="maps.hermitcraft.dinip.pt" src="https://info.dinip.pt/js/t-events.js"></script>
+		</Fragment>}
+		{/* Animates season changes. Chrome ignored this in the external stylesheet. */}
+		<style is:inline>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto } }</style>
+		<script is:inline defer src={`/configs/season${season}.js`}></script>
+	</head>
+	<body data-season={season} data-signin={signin} data-markers={markers} style={`--season:${freshness(season)}`}>
+		<main id="map" role="region" aria-label={`Hermitcraft season ${season} map`}></main>
+		<div id="veil" class="veil" style={`background-image:url(${strip.find((s) => s.n === season)?.src})`}></div>
+		<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+			<marker id="arrowhead" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z"></path></marker>
+		</svg>
+		<svg id="cross" class="cross" viewBox="0 0 44 44" aria-hidden="true">
+			<circle cx="22" cy="22" r="17" fill="none" stroke="#15191c" stroke-width="7"></circle>
+			<circle cx="22" cy="22" r="17" fill="none" stroke="#fff" stroke-width="4"></circle>
+			<circle cx="22" cy="22" r="3.5" fill="#fff" stroke="#15191c" stroke-width="1.5"></circle>
+		</svg>
+
+		<header class="top">
+			<h1 class="sr">{title}</h1>
+			<button class="logo" data-act="about" title="About and credits" aria-label="About Hermitcraft Maps"><img src="/html/apple-touch-icon.png" alt="" width="34" height="34" /></button>
+			<div class="find">
+				<div id="find">
+					<label class="sr" for="q">Search season {season}</label>
+					<input id="q" type="search" autocomplete="off" aria-expanded="false" aria-controls="results" placeholder={`Search season ${season}`} />
+					<div class="res" id="results" hidden></div>
+					<div id="note"></div>
+				</div>
+			</div>
+			<div class="right" id="views"></div>
+			<button class="btn account" id="account" data-act="account" title="Your account" hidden></button>
+		</header>
+
+		<div id="card"></div>
+		<div class="fab" id="fab"></div>
+		<div id="sheet" aria-live="polite"></div>
+
+		<nav class="strip" id="strip" aria-label="Seasons">
+			{
+				strip.map(({ n, src }) => (
+					<a href={`/season${n}/`} class:list={{ on: n === season }} style={`--p:${freshness(n)};view-transition-name:season${n}`} aria-label={`Season ${n}`} aria-current={n === season ? "page" : undefined}>
+						<img src={src} alt="" />
+						<b>{n}</b>
+						{n === season && <span id="season-info" />}
+					</a>
+				))
+			}
+		</nav>
+
+		<dialog class="about" id="about" aria-labelledby="about-title">
+			<form method="dialog"><button class="x" aria-label="Close">&times;</button></form>
+			<h2 id="about-title">Hermitcraft Maps</h2>
+			<p>
+				Rendered by <a href="https://dinip.pt/">Dinip</a> with <a href="https://github.com/miclav/mapcrafter">Mapcrafter</a> and shown with <a href="https://leafletjs.com/">Leaflet</a>.
+				This project is run by the community and is not affiliated with <a href="https://hermitcraft.com/">Hermitcraft</a>.
+			</p>
+			<p id="updated"></p>
+			<h3>Who added the markers</h3>
+			<p>The community. Click a marker to see who added it, if they chose to be named. Older ones are credited from the <a href="https://github.com/Dinip/hermitcraft/commits/75a9ce7c0ec9f6314134cba070c757f162eed0f1">GitHub history</a> and <a href="https://www.reddit.com/r/HermitCraft/comments/f9nnqp/season_6_list_of_coordinates/">a Reddit thread</a>.</p>
+			<h3>Contact</h3>
+			<ul>
+				<li><a href="https://github.com/Dinip/hermitcraft">GitHub</a></li>
+				<li><a href="https://discord.gg/YQ5ctu5xXw">Discord</a></li>
+				<li><a href="https://reddit.com/user/Dinip12/">Reddit</a></li>
+				<li><a href="mailto:me@dinip.pt">me@dinip.pt</a></li>
+				<li><a href="/privacy">Privacy</a></li>
+				<li><a href="/terms">Terms</a></li>
+			</ul>
+			<div id="maintainers">
+			<h3>Maintainers</h3>
+			<ul>
+				<li><a href={`/api/login/discord?to=/season${season}`}>Sign in with Discord</a></li>
+				<li><a href={`/api/login/github?to=/season${season}`}>Sign in with GitHub</a></li>
+				{local && <li><a href={`/api/login/dev?as=admin&to=/season${season}`}>Test maintainer (local only)</a></li>}
+			</ul>
+			</div>
+		</dialog>
+
+		<dialog class="about" id="who" aria-labelledby="who-name">
+			<form method="dialog"><button class="x" aria-label="Close">&times;</button></form>
+			<h2 id="who-name"></h2>
+			<p id="who-about"></p>
+			<p>Account ID: <span id="who-id"></span></p>
+			<p><button class="btn" data-act="signout">Sign out</button></p>
+		</dialog>
+
+		<script>
+			import "../scripts/map.js";
+		</script>
+	</body>
+</html>

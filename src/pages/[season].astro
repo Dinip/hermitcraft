@@ -1,0 +1,12 @@
+---
+import LayoutMaps from "../layouts/LayoutMaps.astro";
+import { seasons } from "../constants/seasons";
+
+export function getStaticPaths() {
+	return seasons.map((season) => ({ params: { season: `season${season}` }, props: { season } }));
+}
+
+const { season } = Astro.props;
+---
+
+<LayoutMaps {season} />
