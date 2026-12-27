@@ -24,7 +24,7 @@ const strip = await Promise.all(
 const share = await getImage({ src: cover(season), width: 1200, format: "jpg" });
 const local = import.meta.env.DEV || !!import.meta.env.PUBLIC_LOCAL;
 // Cloudflare sets the branch name when it builds.
-const preview = !!import.meta.env.PUBLIC_PREVIEW || (process.env.CF_PAGES_BRANCH ?? "main") !== "main";
+const preview = (process.env.CF_PAGES_BRANCH ?? "main") !== "main";
 // Straight from the bucket. Locally the bucket is emulated, so the API reads it.
 const markers = local ? `/api/markers/season${season}.json` : `https://hc-cdn-cf.dinip.pt/season${season}/markers.json`;
 const signin = local ? "discord,github,dev" : "discord,github";
