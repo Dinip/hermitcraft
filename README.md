@@ -1,54 +1,67 @@
 # Hermitcraft Maps
 
-The code behind the [Hermitcraft maps](https://maps.hermitcraft.dinip.pt/). The project is run by the community and is not affiliated with [Hermitcraft](https://hermitcraft.com/).
+The code behind [maps.hermitcraft.dinip.pt](https://maps.hermitcraft.dinip.pt/), with 3D and top-down maps of every Hermitcraft season. The community runs this project. It is not affiliated with [Hermitcraft](https://hermitcraft.com/).
 
 ## Add or fix a marker
 
-Use the [map](https://maps.hermitcraft.dinip.pt/). Pick the spot, describe it and sign in with Discord or GitHub to send it. A maintainer checks it before it shows on the map. Pull requests no longer change markers.
+Do it on the [map](https://maps.hermitcraft.dinip.pt/), not in this repo. Pick the spot, describe it, then sign in with Discord or GitHub to send it. A maintainer checks it before it shows on the map.
 
-The live marker files are at `https://hc-cdn-cf.dinip.pt/seasonN/markers.json`, for example [season 11](https://hc-cdn-cf.dinip.pt/season11/markers.json). The [`backup-markers` branch](https://github.com/Dinip/hermitcraft/tree/backup-markers) has a daily copy, kept only for history. Editing it does not change the map.
+The live markers are at `https://hc-cdn-cf.dinip.pt/seasonN/markers.json`, for example [season 11](https://hc-cdn-cf.dinip.pt/season11/markers.json). The [`backup-markers` branch](https://github.com/Dinip/hermitcraft/tree/backup-markers) is only a daily backup of them. Editing it does not change the map.
 
-Pull requests are welcome for code and for icons. Icons are 24x24 PNG files in `public/icons`.
+## Contribute code or icons
 
-## How it works
+Open a pull request. GitHub runs the tests and the build on it.
 
-Astro site on Cloudflare Pages. Tiles and marker files are in R2.
+Icons are 24x24 PNG files in `public/icons`. To add a hermit to the suggestion form, name the icon after them, like `grian.png`, and add them to `HERMITS` in `src/scripts/map.js`.
 
-- Markers are `seasonN/markers.json` in the tiles bucket. The map gets them from `https://hc-cdn-cf.dinip.pt/seasonN/markers.json`, without the API or database. This needs a CORS rule on the bucket that allows `GET` from any origin, and a Cloudflare cache rule that bypasses the cache for `/markers.json`, placed after the tiles rule. Locally the bucket is emulated, so the map uses `/api/markers/seasonN.json`.
-- `functions/api/[[path]].js` handles sign-in, suggestions and approvals.
-- D1 has one table, the approval queue. If it is down, the map still works.
+For questions or ideas, [open an issue](https://github.com/Dinip/hermitcraft/issues) or join the [Discord](https://discord.gg/YQ5ctu5xXw).
 
-## Run locally
+## Run it locally
+
+You need Node 22.19 or newer.
 
 ```sh
 corepack enable
 pnpm install
 cp wrangler.example.toml wrangler.toml
-cp .dev.vars.example .dev.vars          # then set SESSION_SECRET
-pnpm import-markers                     # copies the live markers to the emulated bucket
+cp .dev.vars.example .dev.vars          # then set SESSION_SECRET to 16 characters or more
+pnpm import-markers                     # copies the live markers to the local bucket
 pnpm wrangler d1 execute local --local --file schema.sql
-pnpm local                              # add --ip <address> to reach it from other devices
-pnpm test
+pnpm local                              # builds the site and serves it with the API
 ```
 
-The API, R2 and D1 are emulated, so nothing touches production. "Test account" signs in as a visitor. "Test maintainer", in the box behind the site name, can approve.
+The bucket and database are emulated, so nothing you do changes the live map. Map tiles still come from the live server.
 
-## Deploy
+To try suggestions, sign in with "Test account". To approve them, click the logo, then "Test maintainer".
 
-Cloudflare Pages deploys `main`. All production settings are in the Pages dashboard. Do not commit a `wrangler.toml`, because it can override them.
+Run `pnpm test` to test the API. After changing the site, run `pnpm local` again to rebuild it.
 
-- **Build:** `pnpm build`, with `dist` as the output directory.
-- **Bindings:** `BUCKET` is the R2 bucket with the tiles and `DB` is the D1 database.
+## How it works
 
-- **Maintainers:** list them in the `ADMINS` variable, separated by commas, as `github:<id>` or `discord:<id>`. People see their own id by clicking their name on the map after signing in.
-- **Secrets:** production and preview each need the ones in `.dev.vars.example`, without `ADMINS` and `DEV_LOGIN`.
-- **Sign-in apps:** the Discord app and the GitHub App each need `https://<host>/api/callback/discord` or `/github` as a callback URL. Use a GitHub App, because an OAuth App takes only one callback URL.
-- **Database:** run `schema.sql` in the D1 console to create the table.
+The site is built with Astro and Leaflet, and runs on Cloudflare Pages.
 
-`pnpm preview:deploy` uploads the current files to https://redesign.hermitcraftstatic.pages.dev. Previews share the bucket and database with production, so approvals there are real. They do not count in the statistics.
+- **Tiles and markers** are in an R2 bucket. The map reads both from the bucket's public address, so it works even if the API or database is down.
+- **The API**, in `functions/api/[[path]].js`, handles sign-in, suggestions and approvals. Approving a suggestion updates that season's `markers.json`.
+- **The database**, on D1, holds the suggestions. `schema.sql` creates its only table.
 
-In the Pages settings, keep automatic preview deployments off. A preview of any pushed branch would run that branch's code with access to the live bucket and database.
+## Deployment
+
+Cloudflare Pages deploys `main`. Its settings are in the Pages dashboard, so do not commit a `wrangler.toml`, which can override them.
+
+| Setting | Value |
+| --- | --- |
+| Build command | `pnpm build` |
+| Build output directory | `dist` |
+| `BUCKET` | Binding to the R2 bucket |
+| `DB` | Binding to the D1 database |
+| `ADMINS` | Maintainers, as `github:<id>` or `discord:<id>`, separated by commas |
+| Secrets | The rest of `.dev.vars.example`, except `DEV_LOGIN` |
+
+- To find your ID for `ADMINS`, sign in and click your name on the map.
+- The Discord app needs the callback URL `https://<host>/api/callback/discord`, and the GitHub App needs `https://<host>/api/callback/github`.
+- The bucket needs a CORS rule that allows `GET` from any origin. It also needs a cache rule that bypasses the cache for `/markers.json`, placed after the rule for tiles.
+- Keep preview deployments off, or give them their own bucket and database. Otherwise, code from any branch pushed here can change the live data.
 
 ## Licence
 
-The code is under the [MIT licence](LICENSE). The licence does not cover the Hermitcraft name, the player skins the icons are based on, or the map images.
+The code is under the [MIT licence](LICENSE). It does not cover the Hermitcraft name, the player skins used in the icons, or the map images.

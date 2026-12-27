@@ -10,8 +10,7 @@
     "astro": "astro",
     "import-markers": "node scripts/import-markers.mjs",
     "test": "node --test",
-    "local": "PUBLIC_LOCAL=1 astro build && wrangler pages dev dist",
-    "preview:deploy": "PUBLIC_PREVIEW=1 astro build && wrangler pages deploy dist --project-name hermitcraftstatic --branch redesign --commit-dirty=true"
+    "local": "PUBLIC_LOCAL=1 astro build && wrangler pages dev dist"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
