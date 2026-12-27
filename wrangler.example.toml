@@ -1,0 +1,12 @@
+# Copy to wrangler.toml for local use. Production settings are in the Cloudflare Pages dashboard.
+name = "hermitcraft-maps"
+compatibility_date = "2026-12-01"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "local"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "local"
+database_id = "local"

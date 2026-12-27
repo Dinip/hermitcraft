@@ -1,18 +1,37 @@
 {
-  "name": "hermitcraft",
-  "version": "1.0.0",
-  "description": "",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Dinip/hermitcraft.git"
+  "name": "hermitmaps",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev --host",
+    "start": "astro dev --host",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "import-markers": "node scripts/import-markers.mjs",
+    "test": "node --test",
+    "local": "PUBLIC_LOCAL=1 astro build && wrangler pages dev dist",
+    "preview:deploy": "PUBLIC_PREVIEW=1 astro build && wrangler pages deploy dist --project-name hermitcraftstatic --branch redesign --commit-dirty=true"
   },
-  "author": "dinip",
-  "bugs": {
-    "url": "https://github.com/Dinip/hermitcraft/issues"
+  "dependencies": {
+    "@astrojs/check": "^0.9.12",
+    "astro": "^7.5.3",
+    "leaflet": "^1.9.4",
+    "sharp": "^0.35.6",
+    "typescript": "^6.0.0"
   },
-  "homepage": "https://github.com/Dinip/hermitcraft#readme",
   "devDependencies": {
-    "@actions/core": "^1.6.0",
-    "@actions/github": "^5.0.0"
+    "wrangler": "^4.177.0"
+  },
+  "packageManager": "pnpm@10.11.1",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp",
+      "workerd"
+    ]
   }
 }

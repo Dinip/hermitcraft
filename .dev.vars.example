@@ -1,0 +1,12 @@
+# Copy to .dev.vars for local use. In production, set these as Pages secrets, without ADMINS and DEV_LOGIN.
+SESSION_SECRET=change-me-to-a-long-random-string
+# Accounts that can approve. In production this is a variable in the Pages dashboard.
+ADMINS=dev:admin
+DISCORD_CLIENT_ID=
+DISCORD_CLIENT_SECRET=
+GITHUB_CLIENT_ID=
+GITHUB_CLIENT_SECRET=
+# Optional: a Discord channel webhook that announces new suggestions.
+DISCORD_WEBHOOK=
+# Adds fake local accounts. Only works over plain http.
+DEV_LOGIN=1

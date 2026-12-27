@@ -1,23 +1,54 @@
-# Hermitcraft's coords for online maps
+# Hermitcraft Maps
 
-This repository contains the markers files used in Hermitcraft's [map renders](https://maps.hermitcraft.dinip.pt/).
+The code behind the [Hermitcraft maps](https://maps.hermitcraft.dinip.pt/). The project is run by the community and is not affiliated with [Hermitcraft](https://hermitcraft.com/).
 
-## Add or edit coordinates and icons
+## Add or fix a marker
 
-1. Fork this repository
+Use the [map](https://maps.hermitcraft.dinip.pt/). Pick the spot, describe it and sign in with Discord or GitHub to send it. A maintainer checks it before it shows on the map. Pull requests no longer change markers.
 
-2. Edit respective markers.js file. The format is the following `{ "pos": [X, Z, Y(if unknown set to 64)], "title": "Marker Title Here", "icon": "poi.png" },`.
-Default icon is `poi.png`, there are more icons available in icons folder and you can add more with 24x24 resolution. Markers are also divided by categories, if you want to rearrange those you can, just keep the file organized.
+The live marker files are at `https://hc-cdn-cf.dinip.pt/seasonN/markers.json`, for example [season 11](https://hc-cdn-cf.dinip.pt/season11/markers.json). The [`backup-markers` branch](https://github.com/Dinip/hermitcraft/tree/backup-markers) has a daily copy, kept only for history. Editing it does not change the map.
 
-3. After the changes are done **make a pull request**.
-I will verify the requests manually just to prevent abuse. After the approval they will be applied to the respective map.
-*At this stage you can add your reddit username to the pull request comments to be displayed instead of the github username in the "Thanks to" list on the index page of the maps.*
+Pull requests are welcome for code and for icons. Icons are 24x24 PNG files in `public/icons`.
 
-**Note: Don't forget to make the pull request, otherwise the changes will not be applied to the map.**  
-Here is a [little video](https://www.youtube.com/watch?v=nk7hJuQrZKE) that might help you using github (Fork, edit, commit and pull request).  
-Also check [this article](https://github.com/KirstieJane/STEMMRoleModels/wiki/Syncing-your-fork-to-the-original-repository-via-the-browser) to know how to sync your fork with the main repo after an update.  
+## How it works
 
-If you have any doubt or suggestion [open a new issue](https://github.com/Dinip/hermitcraft/issues) or [send me a message via reddit](https://reddit.com/user/Dinip12/).
+Astro site on Cloudflare Pages. Tiles and marker files are in R2.
 
-Disclaimer: This project is run by the community and is not affiliated directly with [https://hermitcraft.com/](https://hermitcraft.com/).  
-Responsible for the project: [Dinip (Github)](https://github.com/dinip) / [Dinip (Reddit)](https://reddit.com/user/Dinip12/).
+- Markers are `seasonN/markers.json` in the tiles bucket. The map gets them from `https://hc-cdn-cf.dinip.pt/seasonN/markers.json`, without the API or database. This needs a CORS rule on the bucket that allows `GET` from any origin, and a Cloudflare cache rule that bypasses the cache for `/markers.json`, placed after the tiles rule. Locally the bucket is emulated, so the map uses `/api/markers/seasonN.json`.
+- `functions/api/[[path]].js` handles sign-in, suggestions and approvals.
+- D1 has one table, the approval queue. If it is down, the map still works.
+
+## Run locally
+
+```sh
+corepack enable
+pnpm install
+cp wrangler.example.toml wrangler.toml
+cp .dev.vars.example .dev.vars          # then set SESSION_SECRET
+pnpm import-markers                     # copies the live markers to the emulated bucket
+pnpm wrangler d1 execute local --local --file schema.sql
+pnpm local                              # add --ip <address> to reach it from other devices
+pnpm test
+```
+
+The API, R2 and D1 are emulated, so nothing touches production. "Test account" signs in as a visitor. "Test maintainer", in the box behind the site name, can approve.
+
+## Deploy
+
+Cloudflare Pages deploys `main`. All production settings are in the Pages dashboard. Do not commit a `wrangler.toml`, because it can override them.
+
+- **Build:** `pnpm build`, with `dist` as the output directory.
+- **Bindings:** `BUCKET` is the R2 bucket with the tiles and `DB` is the D1 database.
+
+- **Maintainers:** list them in the `ADMINS` variable, separated by commas, as `github:<id>` or `discord:<id>`. People see their own id by clicking their name on the map after signing in.
+- **Secrets:** production and preview each need the ones in `.dev.vars.example`, without `ADMINS` and `DEV_LOGIN`.
+- **Sign-in apps:** the Discord app and the GitHub App each need `https://<host>/api/callback/discord` or `/github` as a callback URL. Use a GitHub App, because an OAuth App takes only one callback URL.
+- **Database:** run `schema.sql` in the D1 console to create the table.
+
+`pnpm preview:deploy` uploads the current files to https://redesign.hermitcraftstatic.pages.dev. Previews share the bucket and database with production, so approvals there are real. They do not count in the statistics.
+
+In the Pages settings, keep automatic preview deployments off. A preview of any pushed branch would run that branch's code with access to the live bucket and database.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The licence does not cover the Hermitcraft name, the player skins the icons are based on, or the map images.

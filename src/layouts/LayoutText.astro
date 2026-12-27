@@ -1,0 +1,31 @@
+---
+const { title } = Astro.props.frontmatter;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{title} - Hermitcraft Maps</title>
+		<link rel="icon" type="image/png" sizes="32x32" href="/html/favicon-32x32.png" />
+		<meta name="theme-color" content="#15191c" />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Archivo:wght@400;600&display=swap" />
+	</head>
+	<body>
+		<nav><a href="/">Back to the map</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
+		<main><h1>{title}</h1><slot /></main>
+	</body>
+</html>
+
+<style is:global>
+	body{margin:0 auto;max-width:68ch;padding:24px 20px 64px;font:17px/1.6 Archivo,sans-serif;background:#15191c;color:#f0f3f2}
+	h1,h2{font-family:"Big Shoulders Display",sans-serif;font-weight:900;line-height:1}
+	h1{font-size:52px;margin:36px 0 20px}
+	h2{font-size:30px;margin:36px 0 8px}
+	p,li{color:#c3cccd}
+	a{color:#e8936a}
+	nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+	nav a{padding:8px 0}
+	:focus-visible{outline:3px solid #fff;outline-offset:2px}
+</style>
