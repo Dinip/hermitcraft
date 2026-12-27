@@ -13,6 +13,10 @@ updates:
     directory: /
     patterns: ["*"]
     multi-ecosystem-group: dependencies
+    ignore:
+      # astro check does not support TypeScript 7
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
