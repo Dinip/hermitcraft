@@ -21,9 +21,6 @@ importers:
       leaflet:
         specifier: ^1.9.4
         version: 1.9.4
-      sharp:
-        specifier: ^0.35.6
-        version: 0.35.6(@types/node@26.6.12)
       typescript:
         specifier: ^6.0.0
         version: 6.0.3
@@ -3611,6 +3608,7 @@ snapshots:
       '@img/sharp-win32-ia32': 0.35.6
       '@img/sharp-win32-x64': 0.35.6
       '@types/node': 26.6.12
+    optional: true
 
   shiki@4.8.2:
     dependencies:
