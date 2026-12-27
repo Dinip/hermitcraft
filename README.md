@@ -12,7 +12,7 @@ The live markers are at `https://hc-cdn-cf.dinip.pt/seasonN/markers.json`, for e
 
 Open a pull request. GitHub runs the tests and the build on it.
 
-Icons are 24x24 PNG files in `public/icons`. To add a hermit to the suggestion form, name the icon after them, like `grian.png`, and add them to `HERMITS` in `src/scripts/map.js`.
+Icons are 24x24 PNG files in `public/icons`. To add a hermit to the suggestion form, name the icon after them, like `grian.png`, and add them to `HERMITS` in `src/scripts/hermits.js`. Shared builds need no icon of their own, because the map combines the faces.
 
 For questions or ideas, [open an issue](https://github.com/Dinip/hermitcraft/issues) or join the [Discord](https://discord.gg/YQ5ctu5xXw).
 
@@ -34,7 +34,7 @@ The bucket and database are emulated, so nothing you do changes the live map. Ma
 
 To try suggestions, sign in with "Test account". To approve them, click the logo, then "Test maintainer".
 
-Run `pnpm test` to test the API. After changing the site, run `pnpm local` again to rebuild it.
+Run `pnpm test` to test the API and the icon names. After changing the site, run `pnpm local` again to rebuild it.
 
 ## How it works
 
