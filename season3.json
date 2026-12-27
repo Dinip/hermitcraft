@@ -1,0 +1,665 @@
+{
+	"season": 3,
+	"updated": "2026-12-24T00:11:40.367Z",
+	"groups": [
+		{
+			"id": "bases",
+			"name": "Bases"
+		},
+		{
+			"id": "hermithills",
+			"name": "Hermit Hills Houses"
+		},
+		{
+			"id": "other",
+			"name": "Other"
+		}
+	],
+	"markers": [
+		{
+			"id": "m1",
+			"group": "bases",
+			"world": "world",
+			"title": "Mumbo's Mumbowl",
+			"pos": [
+				1560,
+				101,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m2",
+			"group": "bases",
+			"world": "world",
+			"title": "Zeuljin's Castle",
+			"pos": [
+				1255,
+				800,
+				64
+			],
+			"icon": "zueljin.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m3",
+			"group": "bases",
+			"world": "world",
+			"title": "Cleo's Base",
+			"pos": [
+				1693,
+				325,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m4",
+			"group": "bases",
+			"world": "world",
+			"title": "Xisuma's Base",
+			"pos": [
+				1389,
+				1755,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m5",
+			"group": "bases",
+			"world": "world",
+			"title": "False's Islands",
+			"pos": [
+				4136,
+				3140,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m6",
+			"group": "bases",
+			"world": "world",
+			"title": "Biffa's Base",
+			"pos": [
+				896,
+				597,
+				64
+			],
+			"icon": "biffa.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m7",
+			"group": "bases",
+			"world": "world",
+			"title": "xB's Base",
+			"pos": [
+				908,
+				4292,
+				64
+			],
+			"icon": "xb.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m8",
+			"group": "bases",
+			"world": "world",
+			"title": "Keralis' Base",
+			"pos": [
+				-362,
+				1536,
+				64
+			],
+			"icon": "keralis.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m9",
+			"group": "bases",
+			"world": "world",
+			"title": "Spumwack's Base",
+			"pos": [
+				802,
+				128,
+				64
+			],
+			"icon": "spumwack.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m10",
+			"group": "bases",
+			"world": "world",
+			"title": "Sl1pg8r's Fulcrum",
+			"pos": [
+				-4023,
+				3812,
+				64
+			],
+			"icon": "sl1pg8r.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m11",
+			"group": "bases",
+			"world": "world",
+			"title": "TopMass's Base",
+			"pos": [
+				1316,
+				368,
+				64
+			],
+			"icon": "topmass.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m12",
+			"group": "bases",
+			"world": "world",
+			"title": "Hypno's Base",
+			"pos": [
+				-4856,
+				1832,
+				64
+			],
+			"icon": "hypno.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m13",
+			"group": "bases",
+			"world": "world",
+			"title": "Impulse's Base (Underground)",
+			"pos": [
+				1226,
+				782,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m14",
+			"group": "bases",
+			"world": "world",
+			"title": "DMac's Base (In Hill)",
+			"pos": [
+				1427,
+				700,
+				64
+			],
+			"icon": "dmac.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m15",
+			"group": "bases",
+			"world": "world",
+			"title": "Etho's Base",
+			"pos": [
+				-1305,
+				2017,
+				64
+			],
+			"icon": "etho.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m16",
+			"group": "hermithills",
+			"world": "world",
+			"title": "Hypno's House",
+			"pos": [
+				1300,
+				530,
+				64
+			],
+			"icon": "hypno.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m17",
+			"group": "hermithills",
+			"world": "world",
+			"title": "Joe's Cheers House",
+			"pos": [
+				1200,
+				615,
+				64
+			],
+			"icon": "joe.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m18",
+			"group": "hermithills",
+			"world": "world",
+			"title": "Xisuma's House",
+			"pos": [
+				1139,
+				666,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m19",
+			"group": "hermithills",
+			"world": "world",
+			"title": "Jevin's House",
+			"pos": [
+				1100,
+				630,
+				64
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m20",
+			"group": "hermithills",
+			"world": "world",
+			"title": "False's House",
+			"pos": [
+				1171,
+				560,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m21",
+			"group": "hermithills",
+			"world": "world",
+			"title": "Tango's House",
+			"pos": [
+				1150,
+				750,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m22",
+			"group": "hermithills",
+			"world": "world",
+			"title": "Crown Hall",
+			"pos": [
+				1328,
+				709,
+				64
+			],
+			"icon": "sl1pg8r.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m23",
+			"group": "hermithills",
+			"world": "world",
+			"title": "Sl1pg8r's House",
+			"pos": [
+				1405,
+				685,
+				64
+			],
+			"icon": "sl1pg8r.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m24",
+			"group": "hermithills",
+			"world": "world",
+			"title": "The Hairy Eyeball",
+			"pos": [
+				1343,
+				571,
+				64
+			],
+			"icon": "tfc.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m25",
+			"group": "hermithills",
+			"world": "world",
+			"title": "Mumbo's Hot Air Balloon",
+			"pos": [
+				1181,
+				750,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m26",
+			"group": "hermithills",
+			"world": "world",
+			"title": "xB's House",
+			"pos": [
+				1133,
+				692,
+				64
+			],
+			"icon": "xb.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m27",
+			"group": "hermithills",
+			"world": "world",
+			"title": "Skyzm's House",
+			"pos": [
+				1427,
+				700,
+				130
+			],
+			"icon": "skyzm.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m28",
+			"group": "other",
+			"world": "world",
+			"title": "Mooshroom island",
+			"pos": [
+				4118,
+				-6470,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m29",
+			"group": "other",
+			"world": "world",
+			"title": "Mesa",
+			"pos": [
+				-115,
+				1412,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m30",
+			"group": "other",
+			"world": "world",
+			"title": "Ice spikes",
+			"pos": [
+				2023,
+				-4512,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m31",
+			"group": "other",
+			"world": "world",
+			"title": "Roofed Forest",
+			"pos": [
+				-768,
+				-227,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m32",
+			"group": "other",
+			"world": "world",
+			"title": "Savanna",
+			"pos": [
+				466,
+				2294,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m33",
+			"group": "other",
+			"world": "world",
+			"title": "Quadruple witch hut",
+			"pos": [
+				16,
+				352,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m34",
+			"group": "other",
+			"world": "world",
+			"title": "Horse farm island",
+			"pos": [
+				1264,
+				-1344,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m35",
+			"group": "other",
+			"world": "world",
+			"title": "Monkeyfarm's Monkey Island",
+			"pos": [
+				5172,
+				1105,
+				64
+			],
+			"icon": "monkeyfarm.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m36",
+			"group": "other",
+			"world": "world",
+			"title": "Hermit Hills",
+			"pos": [
+				1172,
+				700,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m37",
+			"group": "other",
+			"world": "world",
+			"title": "Hermit Thrillz",
+			"pos": [
+				880,
+				835,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m38",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's Passive Mob Farm",
+			"pos": [
+				8100,
+				5377,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m39",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's Squid Farm",
+			"pos": [
+				42,
+				2962,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m40",
+			"group": "other",
+			"world": "world",
+			"title": "Impulse's Ghast Catcher",
+			"pos": [
+				245,
+				2956,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m41",
+			"group": "other",
+			"world": "world",
+			"title": "False's Christmas Village",
+			"pos": [
+				-1892,
+				6255,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m42",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's Sheep Farm (Rainbowfall)",
+			"pos": [
+				3326,
+				3653,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		},
+		{
+			"id": "m43",
+			"group": "other",
+			"world": "world",
+			"title": "Hermit Hallows",
+			"pos": [
+				6954,
+				8873,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"cherryredcrimes"
+			]
+		}
+	]
+}

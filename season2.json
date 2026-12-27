@@ -1,0 +1,357 @@
+{
+	"season": 2,
+	"updated": "2026-12-24T00:11:40.368Z",
+	"groups": [
+		{
+			"id": "other",
+			"name": "Other"
+		}
+	],
+	"markers": [
+		{
+			"id": "m1",
+			"group": "other",
+			"world": "world",
+			"title": "KingDaddyDMAC skeleton farm",
+			"pos": [
+				141,
+				314,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m2",
+			"group": "other",
+			"world": "world",
+			"title": "ZombieCleo",
+			"pos": [
+				-786,
+				-714,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m3",
+			"group": "other",
+			"world": "world",
+			"title": "The Pixel Nerds",
+			"pos": [
+				-131,
+				-131,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m4",
+			"group": "other",
+			"world": "world",
+			"title": "Topmass",
+			"pos": [
+				310,
+				530,
+				64
+			],
+			"icon": "topmass.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m5",
+			"group": "other",
+			"world": "world",
+			"title": "Hermit town",
+			"pos": [
+				380,
+				860,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m6",
+			"group": "other",
+			"world": "world",
+			"title": "Red3yz",
+			"pos": [
+				-250,
+				610,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m7",
+			"group": "other",
+			"world": "world",
+			"title": "Pet cemetary",
+			"pos": [
+				-180,
+				780,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m8",
+			"group": "other",
+			"world": "world",
+			"title": "Jessassin",
+			"pos": [
+				478,
+				3009,
+				64
+			],
+			"icon": "jessassin.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m9",
+			"group": "other",
+			"world": "world",
+			"title": "Boobie Mountain Resort",
+			"pos": [
+				340,
+				260,
+				64
+			],
+			"icon": "keralis.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m10",
+			"group": "other",
+			"world": "world",
+			"title": "Biffa",
+			"pos": [
+				-1240,
+				-750,
+				64
+			],
+			"icon": "biffa.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m11",
+			"group": "other",
+			"world": "world",
+			"title": "Iron Foundry",
+			"pos": [
+				-57,
+				252,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m12",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's Base",
+			"pos": [
+				1153,
+				-383,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m13",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's Gold Farm",
+			"pos": [
+				1488,
+				-1046,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m14",
+			"group": "other",
+			"world": "world",
+			"title": "Hermit Underground",
+			"pos": [
+				1276,
+				-767,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m15",
+			"group": "other",
+			"world": "world",
+			"title": "Monkeyfarm's Base",
+			"pos": [
+				511,
+				855,
+				64
+			],
+			"icon": "monkeyfarm.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m16",
+			"group": "other",
+			"world": "world",
+			"title": "Mumbo's Base",
+			"pos": [
+				19,
+				1194,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m17",
+			"group": "other",
+			"world": "world",
+			"title": "New Hermit Town",
+			"pos": [
+				-3583,
+				1320,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m18",
+			"group": "other",
+			"world": "world",
+			"title": "sl1pg8tr's Base",
+			"pos": [
+				-3675,
+				1553,
+				64
+			],
+			"icon": "sl1pg8r.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m19",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's Guardian Farm",
+			"pos": [
+				2743,
+				-300,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m20",
+			"group": "other",
+			"world": "world",
+			"title": "King Happy's Base",
+			"pos": [
+				-3549,
+				600,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m21",
+			"group": "other",
+			"world": "world",
+			"title": "Mumbo's New Hermiton House",
+			"pos": [
+				-3541,
+				1330,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m22",
+			"group": "other",
+			"world": "world",
+			"title": "Mumbo's New Hermiton Redstone Consultancy",
+			"pos": [
+				-3410,
+				1363,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m23",
+			"group": "other",
+			"world": "world",
+			"title": "Mumbo's Old Redtone Consultancy",
+			"pos": [
+				354,
+				809,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"camdendenson1"
+			]
+		}
+	]
+}

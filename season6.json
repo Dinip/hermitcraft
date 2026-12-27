@@ -1,0 +1,4008 @@
+{
+	"season": 6,
+	"updated": "2026-12-24T00:12:20.757Z",
+	"groups": [
+		{
+			"id": "hermitisland",
+			"name": "Hermit Island"
+		},
+		{
+			"id": "nearhermitisland",
+			"name": "Near Hermit Island"
+		},
+		{
+			"id": "nowhere",
+			"name": "Middle of Nowhere"
+		},
+		{
+			"id": "114area",
+			"name": "1.14 Area"
+		},
+		{
+			"id": "hermitville",
+			"name": "Hermitville"
+		},
+		{
+			"id": "minigames",
+			"name": "Hermitland Minigames"
+		},
+		{
+			"id": "hermitlandshops",
+			"name": "Hermitland Shops"
+		},
+		{
+			"id": "demise_skin_changers",
+			"name": "Demise and Skin Changers"
+		},
+		{
+			"id": "farms",
+			"name": "Farms"
+		},
+		{
+			"id": "golfHoles",
+			"name": "Golf Holes"
+		}
+	],
+	"markers": [
+		{
+			"id": "m1",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Spawn",
+			"pos": [
+				-1300,
+				-1050,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m2",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Concorp entrance",
+			"pos": [
+				-525,
+				-1000,
+				64
+			],
+			"icon": "concorp.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m3",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Industrial",
+			"pos": [
+				-540,
+				-785,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m4",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Xmas village",
+			"pos": [
+				-465,
+				-1430,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m5",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Tango Base",
+			"pos": [
+				-400,
+				-1300,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m6",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Team STAR HQ",
+			"pos": [
+				-285,
+				-645,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m7",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Falsesymmetry Base",
+			"pos": [
+				-280,
+				-1250,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m8",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Medieval",
+			"pos": [
+				-280,
+				-850,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m9",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Rendog Dojo",
+			"pos": [
+				-250,
+				-1400,
+				64
+			],
+			"icon": "rendog.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m10",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Tower Bay",
+			"pos": [
+				-215,
+				-390,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m11",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Ryder Cup",
+			"pos": [
+				-170,
+				-800,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m12",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Church of the Cookie",
+			"pos": [
+				-160,
+				-325,
+				250
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m13",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "USS Undercut",
+			"pos": [
+				-135,
+				-865,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m14",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Storage Wars",
+			"pos": [
+				-120,
+				-625,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m15",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Concorp Studios/ITSLAM Set",
+			"pos": [
+				-100,
+				-1115,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m16",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "GTeam HQ",
+			"pos": [
+				-60,
+				-525,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m17",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Scar's Landscaping service",
+			"pos": [
+				-25,
+				-770,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m18",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Cleo's Juggernaut",
+			"pos": [
+				10,
+				-1333,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m19",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Grian and Impulse's Iskall Killing Ride",
+			"pos": [
+				15,
+				-845,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"diamondelytra"
+			]
+		},
+		{
+			"id": "m20",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Cleo's Tortuga",
+			"pos": [
+				50,
+				-1260,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m21",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "iTrade",
+			"pos": [
+				55,
+				-850,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m22",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Stressmonster Base",
+			"pos": [
+				85,
+				15,
+				64
+			],
+			"icon": "stress.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m23",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Modern",
+			"pos": [
+				90,
+				-685,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m24",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Mall Entrance",
+			"pos": [
+				125,
+				-900,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m25",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Top Gunpowder",
+			"pos": [
+				145,
+				-930,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m26",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Scar's Volcano",
+			"pos": [
+				175,
+				-1350,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m27",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Statue of Hermitty",
+			"pos": [
+				220,
+				-1025,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m28",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Vault 6 Entrance",
+			"pos": [
+				240,
+				-710,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m29",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Sahara Entrance",
+			"pos": [
+				240,
+				-800,
+				64
+			],
+			"icon": "sahara.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m30",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Stock market",
+			"pos": [
+				240,
+				-900,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m31",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Impulse's Base / iBay",
+			"pos": [
+				-620,
+				-724,
+				68
+			],
+			"icon": "impulse.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m32",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Zedaph and Tango's Chicken Fountain",
+			"pos": [
+				-586,
+				-684,
+				74
+			],
+			"icon": "chicken.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m33",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "ConCorp Super Smelter",
+			"pos": [
+				-658,
+				-1052,
+				67
+			],
+			"icon": "concorp.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m34",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Tag HQ",
+			"pos": [
+				-576,
+				-1178,
+				77
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m35",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Grand Central Station",
+			"pos": [
+				-112,
+				-959,
+				63
+			],
+			"icon": "rendog.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m36",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Tek to the Skies",
+			"pos": [
+				42,
+				-916,
+				75
+			],
+			"icon": "tango.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m37",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Hermit Island Kelp Shop",
+			"pos": [
+				61,
+				-868,
+				76
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m38",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "IOU Shops",
+			"pos": [
+				123,
+				-861,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m39",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Hey Coral",
+			"pos": [
+				-10,
+				-825,
+				56
+			],
+			"icon": "concorp.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m40",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Hermit Island Ink Shop",
+			"pos": [
+				29,
+				-833,
+				74
+			],
+			"icon": "false.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m41",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "TFC's Mine-tasm",
+			"pos": [
+				73,
+				-838,
+				72
+			],
+			"icon": "poi.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m42",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Glass Shop",
+			"pos": [
+				113,
+				-892,
+				64
+			],
+			"icon": "wels.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m43",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Ice Shop",
+			"pos": [
+				-58,
+				-858,
+				64
+			],
+			"icon": "stress.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m44",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Booshes Boutique",
+			"pos": [
+				-14,
+				-881,
+				64
+			],
+			"icon": "wels.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m45",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Hermit Island Big Logz Inc. Shop",
+			"pos": [
+				-11,
+				-926,
+				64
+			],
+			"icon": "rendog.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m46",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "The Black Pearl",
+			"pos": [
+				53,
+				-919,
+				55
+			],
+			"icon": "poi.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m47",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "The Bricklayer Shop",
+			"pos": [
+				151,
+				-899,
+				64
+			],
+			"icon": "concorp.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m48",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Whole Lotta Terracotta",
+			"pos": [
+				172,
+				-899,
+				64
+			],
+			"icon": "concorp.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m49",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Post Office",
+			"pos": [
+				49,
+				-660,
+				64
+			],
+			"icon": "wels.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m50",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Hermitcraft Beachfront Visitor and Info. Center",
+			"pos": [
+				110,
+				-650,
+				64
+			],
+			"icon": "cub.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m51",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Ministry of Truth",
+			"pos": [
+				102,
+				-551,
+				64
+			],
+			"icon": "joe.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m52",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Wels' Modern House",
+			"pos": [
+				21,
+				-545,
+				64
+			],
+			"icon": "wels.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m53",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Sad Coral",
+			"pos": [
+				-18,
+				-859,
+				64
+			],
+			"icon": "concorp.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m54",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Quartz, Warts, and Shorts",
+			"pos": [
+				22,
+				-868,
+				64
+			],
+			"icon": "zedaph.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m55",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Hermit Island Cherry Computers",
+			"pos": [
+				28,
+				-888,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m56",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "NHO Nature Fund Trident Shop",
+			"pos": [
+				17,
+				-889,
+				64
+			],
+			"icon": "doc.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m57",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "xB's Modern House",
+			"pos": [
+				-18,
+				-616,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m58",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Mumbo's Iskallium Shop",
+			"pos": [
+				8,
+				-801,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m59",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Python's Shulker Box Shop",
+			"pos": [
+				24,
+				-789,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m60",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Python's Modern House",
+			"pos": [
+				16,
+				-764,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m61",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Jevin's Modern House",
+			"pos": [
+				35,
+				-735,
+				64
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m62",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Docm77's Casino",
+			"pos": [
+				-88,
+				-840,
+				64
+			],
+			"icon": "doc.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m63",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Community Enchanting Center",
+			"pos": [
+				-192,
+				-930,
+				64
+			],
+			"icon": "wels.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m64",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Wels Co. Warehouse",
+			"pos": [
+				-460,
+				-788,
+				64
+			],
+			"icon": "wels.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m65",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Wels Co. Sugar Factory",
+			"pos": [
+				-441,
+				-742,
+				64
+			],
+			"icon": "wels.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m66",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Xisuma's Ice Farm",
+			"pos": [
+				-523,
+				-735,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m67",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Concorp's Tree Farm",
+			"pos": [
+				-733,
+				-1007,
+				64
+			],
+			"icon": "concorp.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m68",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Concorp's Kelp Farm",
+			"pos": [
+				-708,
+				-1059,
+				64
+			],
+			"icon": "concorp.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m69",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Golden i",
+			"pos": [
+				80,
+				-831,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m70",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Xisuma's Turtle Shop",
+			"pos": [
+				90,
+				-856,
+				60
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m71",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Ore Galore",
+			"pos": [
+				148,
+				-920,
+				64
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m72",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Fishy Foods",
+			"pos": [
+				-48,
+				-809,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m73",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Fishy Business",
+			"pos": [
+				-46,
+				-828,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m74",
+			"group": "hermitisland",
+			"world": "world",
+			"title": "Diorama-rama",
+			"pos": [
+				-19,
+				-798,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m75",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Grian Base",
+			"pos": [
+				425,
+				-965,
+				64
+			],
+			"icon": "grian.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m76",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Mumbo's Mining Drill",
+			"pos": [
+				690,
+				-180,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m77",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Scar Cherry Computers Factory",
+			"pos": [
+				532,
+				-210,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m78",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Mumbo Base",
+			"pos": [
+				885,
+				-1000,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m79",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Jevin's Fidget Spinner",
+			"pos": [
+				985,
+				-315,
+				64
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m80",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Whiteout Map",
+			"pos": [
+				1025,
+				-2050,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m81",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Hexabee",
+			"pos": [
+				1150,
+				-1025,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m82",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Xisuma Base",
+			"pos": [
+				1280,
+				-1150,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m83",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Iskall Ice Base",
+			"pos": [
+				20,
+				365,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m84",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Stressmonster Base",
+			"pos": [
+				85,
+				15,
+				64
+			],
+			"icon": "stress.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m85",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Impulse and Tango's Lag District",
+			"pos": [
+				-1170,
+				-1880,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"GTX2GvO"
+			]
+		},
+		{
+			"id": "m86",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Treat your chick",
+			"pos": [
+				-285,
+				1095,
+				64
+			],
+			"icon": "stress.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m87",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Zedaph Ice Base",
+			"pos": [
+				-200,
+				555,
+				64
+			],
+			"icon": "zedaph.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m88",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Jevin base #1",
+			"pos": [
+				1790,
+				-720,
+				64
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m89",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Big Logz Island",
+			"pos": [
+				-976,
+				-1282,
+				68
+			],
+			"icon": "rendog.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m90",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "End Portal",
+			"pos": [
+				-1420,
+				-1371,
+				83
+			],
+			"icon": "poi.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m91",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Jessassin base",
+			"pos": [
+				575,
+				-1469,
+				70
+			],
+			"icon": "jessassin.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m92",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Iskall Ice Base",
+			"pos": [
+				20,
+				365,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m93",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Iskall Desert Village",
+			"pos": [
+				-230,
+				330,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m94",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Joe's Ghost Parthenon",
+			"pos": [
+				-1204,
+				-943,
+				70
+			],
+			"icon": "joe.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m95",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Treasure Island",
+			"pos": [
+				424,
+				-1190,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m96",
+			"group": "nearhermitisland",
+			"world": "world",
+			"title": "Scartecan Temple",
+			"pos": [
+				471,
+				-1191,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m97",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Concorp Map",
+			"pos": [
+				-3080,
+				1030,
+				64
+			],
+			"icon": "concorp.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m98",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Concorp Country Club",
+			"pos": [
+				-2400,
+				985,
+				64
+			],
+			"icon": "concorp.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m99",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Iskall Mushroom Island",
+			"pos": [
+				-2050,
+				10500,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m100",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Joe's Hermitage",
+			"pos": [
+				-1650,
+				35,
+				64
+			],
+			"icon": "joe.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m101",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Love Tropics livestream area",
+			"pos": [
+				-1171,
+				-2477,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m102",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Cub's Pink Axeman Hut",
+			"pos": [
+				-360,
+				-2890,
+				64
+			],
+			"icon": "cub.png",
+			"by": [
+				"GTX2GvO"
+			]
+		},
+		{
+			"id": "m103",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Zedaph desert Base",
+			"pos": [
+				-120,
+				1400,
+				64
+			],
+			"icon": "zedaph.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m104",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Sahara Map",
+			"pos": [
+				270,
+				3700,
+				64
+			],
+			"icon": "sahara.png",
+			"by": [
+				"the_pwd_is_murder"
+			]
+		},
+		{
+			"id": "m105",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Iskall mineshaft",
+			"pos": [
+				483,
+				2984,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"jcole2211"
+			]
+		},
+		{
+			"id": "m106",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Zedaph Woo-den",
+			"pos": [
+				530,
+				1080,
+				64
+			],
+			"icon": "zedaph.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m107",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Wither Battle area",
+			"pos": [
+				1750,
+				-2300,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m108",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Biffa's sea temple base",
+			"pos": [
+				3135,
+				-689,
+				64
+			],
+			"icon": "biffa.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m109",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Xisuma Chunk of Death",
+			"pos": [
+				3352,
+				-375,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m110",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Mining Mesa/Desert",
+			"pos": [
+				4484,
+				-988,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m111",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Tomato Yoshi's area",
+			"pos": [
+				4500,
+				-4500,
+				64
+			],
+			"icon": "tomatoyoshi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m112",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Biffa's Woodland mansion",
+			"pos": [
+				2140,
+				9800,
+				64
+			],
+			"icon": "biffa.png",
+			"by": [
+				"the_pwd_is_murder"
+			]
+		},
+		{
+			"id": "m113",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Iskall's Ice tray",
+			"pos": [
+				240,
+				2950,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"GTX2GvO"
+			]
+		},
+		{
+			"id": "m114",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Impulse's Patreon Monument",
+			"pos": [
+				1360,
+				1120,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"GTX2GvO"
+			]
+		},
+		{
+			"id": "m115",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Impulse's Tango Killing Machine",
+			"pos": [
+				1600,
+				1140,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"GTX2GvO"
+			]
+		},
+		{
+			"id": "m116",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Halloween District",
+			"pos": [
+				2050,
+				30,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Agent-Theta"
+			]
+		},
+		{
+			"id": "m117",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Mumbo's Industrial chunks",
+			"pos": [
+				2120,
+				-3200,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m118",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Doc's Mooshroom Island/Phantom Run",
+			"pos": [
+				-1739,
+				-3457,
+				64
+			],
+			"icon": "doc.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m119",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Zedaph Flower Forest Base",
+			"pos": [
+				288,
+				-2711,
+				64
+			],
+			"icon": "zedaph.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m120",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Welsknight's Super Smelter",
+			"pos": [
+				-314,
+				-2590,
+				64
+			],
+			"icon": "wels.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m121",
+			"group": "nowhere",
+			"world": "world",
+			"title": "False's patreon monument",
+			"pos": [
+				203,
+				-1839,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m122",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Cubfan's Tango Killing Machine",
+			"pos": [
+				-716,
+				-2184,
+				64
+			],
+			"icon": "cub.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m123",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Xisuma's Tango Killing Machine",
+			"pos": [
+				1533,
+				-1494,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m124",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Xisuma Ice Trays",
+			"pos": [
+				3100,
+				1000,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m125",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Anti-AFK Fishing Prank on Xisuma",
+			"pos": [
+				-2729,
+				-890,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m126",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Concorp Coral Farm",
+			"pos": [
+				345,
+				2295,
+				64
+			],
+			"icon": "concorp.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m127",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Stress UFO Crash Site / Mine",
+			"pos": [
+				1705,
+				3497,
+				91
+			],
+			"icon": "stress.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m128",
+			"group": "nowhere",
+			"world": "world",
+			"title": "Joehills' HorClux",
+			"pos": [
+				6169,
+				-1899,
+				19
+			],
+			"icon": "joe.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m129",
+			"group": "114area",
+			"world": "world",
+			"title": "Former 1.13 world border",
+			"pos": [
+				6000,
+				-975,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m130",
+			"group": "114area",
+			"world": "world",
+			"title": "Scar's Sweetberry Village",
+			"pos": [
+				7363,
+				660,
+				65
+			],
+			"icon": "scar.png",
+			"by": [
+				"GTX2GvO"
+			]
+		},
+		{
+			"id": "m131",
+			"group": "114area",
+			"world": "world",
+			"title": "IDEA",
+			"pos": [
+				7650,
+				-630,
+				64
+			],
+			"icon": "idea.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m132",
+			"group": "114area",
+			"world": "world",
+			"title": "Big Iron golem",
+			"pos": [
+				7650,
+				-1500,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m133",
+			"group": "114area",
+			"world": "world",
+			"title": "Bdubs' House/Keralis sewer entrance",
+			"pos": [
+				7675,
+				-1450,
+				64
+			],
+			"icon": "bdubs.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m134",
+			"group": "114area",
+			"world": "world",
+			"title": "New Hermitville",
+			"pos": [
+				7700,
+				-500,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m135",
+			"group": "114area",
+			"world": "world",
+			"title": "Bdubs Castle",
+			"pos": [
+				7825,
+				-1571,
+				70
+			],
+			"icon": "bdubs.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m136",
+			"group": "114area",
+			"world": "world",
+			"title": "Falsewell",
+			"pos": [
+				7800,
+				-750,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m137",
+			"group": "114area",
+			"world": "world",
+			"title": "Hermitland Entrance",
+			"pos": [
+				7885,
+				-430,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m138",
+			"group": "114area",
+			"world": "world",
+			"title": "Hermitland Portal",
+			"pos": [
+				7914,
+				-670,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m139",
+			"group": "114area",
+			"world": "world",
+			"title": "Hippieland",
+			"pos": [
+				7925,
+				-1025,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m140",
+			"group": "114area",
+			"world": "world",
+			"title": "End pillar",
+			"pos": [
+				7933,
+				-738,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m141",
+			"group": "114area",
+			"world": "world",
+			"title": "Cleo's Humvee",
+			"pos": [
+				8000,
+				-425,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m142",
+			"group": "114area",
+			"world": "world",
+			"title": "Idea Map",
+			"pos": [
+				6910,
+				-1530,
+				64
+			],
+			"icon": "idea.png",
+			"by": [
+				"the_pwd_is_murder"
+			]
+		},
+		{
+			"id": "m143",
+			"group": "114area",
+			"world": "world",
+			"title": "Falsewell Stop sign map",
+			"pos": [
+				7560,
+				-3080,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m144",
+			"group": "114area",
+			"world": "world",
+			"title": "Keralis' starter home",
+			"pos": [
+				7628,
+				-1270,
+				85
+			],
+			"icon": "keralis.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m145",
+			"group": "hermitville",
+			"world": "world",
+			"title": "Rendog's Breeding Pit shop",
+			"pos": [
+				7690,
+				-462,
+				64
+			],
+			"icon": "rendog.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m146",
+			"group": "hermitville",
+			"world": "world",
+			"title": "Doc's house",
+			"pos": [
+				7694,
+				-502,
+				64
+			],
+			"icon": "doc.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m147",
+			"group": "hermitville",
+			"world": "world",
+			"title": "False's camper",
+			"pos": [
+				7697,
+				-476,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m148",
+			"group": "hermitville",
+			"world": "world",
+			"title": "False's house",
+			"pos": [
+				7711,
+				-478,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m149",
+			"group": "hermitville",
+			"world": "world",
+			"title": "Grian's house",
+			"pos": [
+				7714,
+				-534,
+				64
+			],
+			"icon": "grian.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m150",
+			"group": "hermitville",
+			"world": "world",
+			"title": "Cub's house",
+			"pos": [
+				7717,
+				-493,
+				64
+			],
+			"icon": "cub.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m151",
+			"group": "hermitville",
+			"world": "world",
+			"title": "Salmon Ghost's house",
+			"pos": [
+				7721,
+				-512,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m152",
+			"group": "hermitville",
+			"world": "world",
+			"title": "Stress's house",
+			"pos": [
+				7723,
+				-542,
+				64
+			],
+			"icon": "stress.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m153",
+			"group": "hermitville",
+			"world": "world",
+			"title": "Mumbo's house",
+			"pos": [
+				7734,
+				-542,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m154",
+			"group": "hermitville",
+			"world": "world",
+			"title": "Iskall's house",
+			"pos": [
+				7749,
+				-533,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m155",
+			"group": "hermitville",
+			"world": "world",
+			"title": "Build-Off grading",
+			"pos": [
+				7773,
+				-478,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m156",
+			"group": "hermitville",
+			"world": "world",
+			"title": "Sahara shop",
+			"pos": [
+				7777,
+				-521,
+				64
+			],
+			"icon": "sahara.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m157",
+			"group": "hermitville",
+			"world": "world",
+			"title": "Villager cemetery",
+			"pos": [
+				7790,
+				-478,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m158",
+			"group": "hermitville",
+			"world": "world",
+			"title": "Cathedral",
+			"pos": [
+				7826,
+				-498,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m159",
+			"group": "hermitville",
+			"world": "world",
+			"title": "Concorp UFO",
+			"pos": [
+				7851,
+				-436,
+				64
+			],
+			"icon": "concorp.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m160",
+			"group": "minigames",
+			"world": "world",
+			"title": "Diamond Drop",
+			"pos": [
+				7725,
+				-697,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m161",
+			"group": "minigames",
+			"world": "world",
+			"title": "Scar's unfinished Cops and Robbers minigame",
+			"pos": [
+				7749,
+				-354,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m162",
+			"group": "minigames",
+			"world": "world",
+			"title": "Let it Rip",
+			"pos": [
+				7836,
+				-731,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m163",
+			"group": "minigames",
+			"world": "world",
+			"title": "Dig Straight Down",
+			"pos": [
+				7864,
+				-670,
+				64
+			],
+			"icon": "grian.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m164",
+			"group": "minigames",
+			"world": "world",
+			"title": "Grian's Floor is Lava",
+			"pos": [
+				7905,
+				-720,
+				64
+			],
+			"icon": "grian.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m165",
+			"group": "minigames",
+			"world": "world",
+			"title": "Joehills' Potentially Deadly Roller Toaster",
+			"pos": [
+				7912,
+				-290,
+				64
+			],
+			"icon": "joe.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m166",
+			"group": "minigames",
+			"world": "world",
+			"title": "Siege of Doom",
+			"pos": [
+				7914,
+				-591,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m167",
+			"group": "minigames",
+			"world": "world",
+			"title": "The Ice Queen's Jousting Event arena",
+			"pos": [
+				7927,
+				-687,
+				64
+			],
+			"icon": "stress.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m168",
+			"group": "minigames",
+			"world": "world",
+			"title": "Cleo's escape room",
+			"pos": [
+				7939,
+				-182,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m169",
+			"group": "minigames",
+			"world": "world",
+			"title": "RUN",
+			"pos": [
+				7941,
+				-528,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m170",
+			"group": "minigames",
+			"world": "world",
+			"title": "Xisuma's Floor is Lava",
+			"pos": [
+				7956,
+				-646,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m171",
+			"group": "minigames",
+			"world": "world",
+			"title": "Scar's Hide and Seek village",
+			"pos": [
+				7957,
+				-416,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m172",
+			"group": "minigames",
+			"world": "world",
+			"title": "Undying minigame",
+			"pos": [
+				7962,
+				-451,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m173",
+			"group": "minigames",
+			"world": "world",
+			"title": "Perfection",
+			"pos": [
+				7976,
+				-157,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m174",
+			"group": "minigames",
+			"world": "world",
+			"title": "Mr. Invincible's Death-defying Stunts",
+			"pos": [
+				7976,
+				-300,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m175",
+			"group": "minigames",
+			"world": "world",
+			"title": "The World's Smallest Theme Park Ride",
+			"pos": [
+				7976,
+				-428,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m176",
+			"group": "minigames",
+			"world": "world",
+			"title": "Summit the Spire",
+			"pos": [
+				7984,
+				-430,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m177",
+			"group": "minigames",
+			"world": "world",
+			"title": "Jack-O-Maze",
+			"pos": [
+				8004,
+				-388,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m178",
+			"group": "minigames",
+			"world": "world",
+			"title": "Speedy Pines",
+			"pos": [
+				8028,
+				-297,
+				64
+			],
+			"icon": "rendog.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m179",
+			"group": "minigames",
+			"world": "world",
+			"title": "Quick Draw",
+			"pos": [
+				8039,
+				-313,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m180",
+			"group": "minigames",
+			"world": "world",
+			"title": "Duck!!",
+			"pos": [
+				8042,
+				-359,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m181",
+			"group": "minigames",
+			"world": "world",
+			"title": "Ravager's Run",
+			"pos": [
+				8050,
+				-395,
+				64
+			],
+			"icon": "cub.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m182",
+			"group": "minigames",
+			"world": "world",
+			"title": "Guess Who",
+			"pos": [
+				8065,
+				-379,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m183",
+			"group": "minigames",
+			"world": "world",
+			"title": "RGB",
+			"pos": [
+				8115,
+				-319,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m184",
+			"group": "hermitlandshops",
+			"world": "world",
+			"title": "Sahara gas station",
+			"pos": [
+				7807,
+				-593,
+				64
+			],
+			"icon": "sahara.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m185",
+			"group": "hermitlandshops",
+			"world": "world",
+			"title": "Thunder shrine",
+			"pos": [
+				7834,
+				-737,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m186",
+			"group": "hermitlandshops",
+			"world": "world",
+			"title": "False's ink shop",
+			"pos": [
+				7880,
+				-591,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m187",
+			"group": "hermitlandshops",
+			"world": "world",
+			"title": "Baby Ice Ice",
+			"pos": [
+				7881,
+				-617,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m188",
+			"group": "hermitlandshops",
+			"world": "world",
+			"title": "Diorite yeeter",
+			"pos": [
+				7882,
+				-581,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m189",
+			"group": "hermitlandshops",
+			"world": "world",
+			"title": "Sahara Eats",
+			"pos": [
+				7882,
+				-602,
+				64
+			],
+			"icon": "sahara.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m190",
+			"group": "hermitlandshops",
+			"world": "world",
+			"title": "XP Me",
+			"pos": [
+				7882,
+				-647,
+				64
+			],
+			"icon": "cub.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m191",
+			"group": "hermitlandshops",
+			"world": "world",
+			"title": "Cherry Computers",
+			"pos": [
+				7885,
+				-631,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m192",
+			"group": "hermitlandshops",
+			"world": "world",
+			"title": "Nuggets for Diamonds",
+			"pos": [
+				7916,
+				-533,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m193",
+			"group": "hermitlandshops",
+			"world": "world",
+			"title": "The Hermitland Food Truck",
+			"pos": [
+				7978,
+				-434,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m194",
+			"group": "demise_skin_changers",
+			"world": "world",
+			"title": "Demise board",
+			"pos": [
+				7868,
+				-694,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m195",
+			"group": "demise_skin_changers",
+			"world": "world",
+			"title": "Demise Dares",
+			"pos": [
+				7809,
+				-685,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m196",
+			"group": "demise_skin_changers",
+			"world": "world",
+			"title": "Totem of Undying shop",
+			"pos": [
+				7869,
+				-705,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m197",
+			"group": "demise_skin_changers",
+			"world": "world",
+			"title": "Mumbo's Saturator",
+			"pos": [
+				7854,
+				-642,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m198",
+			"group": "demise_skin_changers",
+			"world": "world",
+			"title": "Medieval Skin Changer",
+			"pos": [
+				7872,
+				-627,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m199",
+			"group": "demise_skin_changers",
+			"world": "world",
+			"title": "Desaturator 2000",
+			"pos": [
+				7814,
+				-631,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m200",
+			"group": "demise_skin_changers",
+			"world": "world",
+			"title": "The Skin Un-Jumbler",
+			"pos": [
+				7788,
+				-631,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m201",
+			"group": "demise_skin_changers",
+			"world": "world",
+			"title": "Iskall's demise silent auction",
+			"pos": [
+				7796,
+				-653,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m202",
+			"group": "demise_skin_changers",
+			"world": "world",
+			"title": "Iskall's demise resort",
+			"pos": [
+				773,
+				111,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m203",
+			"group": "demise_skin_changers",
+			"world": "world",
+			"title": "Cleo Demise bunker",
+			"pos": [
+				230,
+				-2325,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m204",
+			"group": "demise_skin_changers",
+			"world": "world",
+			"title": "Deadquarters",
+			"pos": [
+				2050,
+				140,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m205",
+			"group": "farms",
+			"world": "world",
+			"title": "Guardian farm",
+			"pos": [
+				190,
+				195,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m206",
+			"group": "farms",
+			"world": "world",
+			"title": "Tango's Mob Farm",
+			"pos": [
+				-460,
+				-1860,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"GTX2GvO"
+			]
+		},
+		{
+			"id": "m207",
+			"group": "farms",
+			"world": "world",
+			"title": "Xisuma's Witch Farm",
+			"pos": [
+				740,
+				-3900,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"GTX2GvO"
+			]
+		},
+		{
+			"id": "m208",
+			"group": "farms",
+			"world": "world",
+			"title": "Farm of unknown provenance",
+			"pos": [
+				1600,
+				620,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"GTX2GvO"
+			]
+		},
+		{
+			"id": "m209",
+			"group": "farms",
+			"world": "world",
+			"title": "Xisuma's Mushroom Farm",
+			"pos": [
+				-3107,
+				3113,
+				104
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m210",
+			"group": "farms",
+			"world": "world",
+			"title": "Doc's Raid Farm/Area 77",
+			"pos": [
+				7690,
+				-1050,
+				64
+			],
+			"icon": "doc.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m211",
+			"group": "farms",
+			"world": "world",
+			"title": "Xisuma's Pillager Farm",
+			"pos": [
+				6917,
+				-505,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"piZzaMizzA2004"
+			]
+		},
+		{
+			"id": "m212",
+			"group": "farms",
+			"world": "world",
+			"title": "False's Ink Farm",
+			"pos": [
+				-3016,
+				-1406,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m213",
+			"group": "farms",
+			"world": "world",
+			"title": "Stress' Trident Farm",
+			"pos": [
+				-1865,
+				1218,
+				64
+			],
+			"icon": "stress.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m214",
+			"group": "farms",
+			"world": "world",
+			"title": "Stress' Ink Farm",
+			"pos": [
+				-659,
+				1099,
+				64
+			],
+			"icon": "stress.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m215",
+			"group": "farms",
+			"world": "world",
+			"title": "Iskall's Guardian Farm",
+			"pos": [
+				-2384,
+				10448,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m216",
+			"group": "farms",
+			"world": "world",
+			"title": "Doc's Original Trident Farm",
+			"pos": [
+				-2580,
+				178,
+				64
+			],
+			"icon": "doc.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m217",
+			"group": "farms",
+			"world": "world",
+			"title": "Xisuma's Original Raid Farm",
+			"pos": [
+				-2315,
+				3213,
+				104
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m218",
+			"group": "farms",
+			"world": "world",
+			"title": "Tango's Charged Creeper Farm",
+			"pos": [
+				-5610,
+				-1353,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m219",
+			"group": "farms",
+			"world": "world",
+			"title": "Concorp creeper farm",
+			"pos": [
+				-1061,
+				-830,
+				90
+			],
+			"icon": "concorp.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m220",
+			"group": "farms",
+			"world": "world",
+			"title": "Tango's Trident Farm",
+			"pos": [
+				-221,
+				-1938,
+				168
+			],
+			"icon": "tango.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m221",
+			"group": "farms",
+			"world": "world",
+			"title": "Mumbo's Mob Farm",
+			"pos": [
+				681,
+				-582,
+				146
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m222",
+			"group": "farms",
+			"world": "world",
+			"title": "Mumbo's Demise bunker",
+			"pos": [
+				900,
+				-440,
+				146
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m223",
+			"group": "farms",
+			"world": "world",
+			"title": "Iskall's Quad Spider Farm",
+			"pos": [
+				-53,
+				710,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m224",
+			"group": "farms",
+			"world": "world",
+			"title": "Welsknight's Ink Farm",
+			"pos": [
+				1220,
+				1844,
+				64
+			],
+			"icon": "wels.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m225",
+			"group": "farms",
+			"world": "world",
+			"title": "iJevin's Spider Farm",
+			"pos": [
+				2195,
+				1844,
+				620
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m226",
+			"group": "farms",
+			"world": "world",
+			"title": "Xisuma's Raid Farm",
+			"pos": [
+				2893,
+				-1389,
+				191
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"DrCheesius"
+			]
+		},
+		{
+			"id": "m227",
+			"group": "farms",
+			"world": "world",
+			"title": "Xisuma's Kelp Farm",
+			"pos": [
+				-383,
+				-411,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Justinwest605"
+			]
+		},
+		{
+			"id": "m228",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 2 Green",
+			"pos": [
+				-2744,
+				1173,
+				90
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m229",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 7 Green",
+			"pos": [
+				-3678,
+				1108,
+				96
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m230",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 11 Green",
+			"pos": [
+				-3843,
+				-138,
+				98
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m231",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 15 Tee",
+			"pos": [
+				-2885,
+				-486,
+				75
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m232",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 18 Green",
+			"pos": [
+				-2469,
+				869,
+				74
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m233",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 8 Tee",
+			"pos": [
+				-3695,
+				1108,
+				93
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m234",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 15 Green",
+			"pos": [
+				-3052,
+				-392,
+				94
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m235",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 17 Green",
+			"pos": [
+				-2943,
+				523,
+				68
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m236",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 3 Green",
+			"pos": [
+				-2879,
+				1266,
+				96
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m237",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 1 Tee",
+			"pos": [
+				-2445,
+				909,
+				74
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m238",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 4 Tee",
+			"pos": [
+				-2897,
+				1248,
+				80
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m239",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 9 Tee",
+			"pos": [
+				-3925,
+				1160,
+				70
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m240",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 2 Tee",
+			"pos": [
+				-2658,
+				1150,
+				86
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m241",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 3 Tee",
+			"pos": [
+				-2734,
+				1195,
+				87
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m242",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 5 Green",
+			"pos": [
+				-3304,
+				1249,
+				105
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m243",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 18 Tee",
+			"pos": [
+				-2916,
+				494,
+				101
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m244",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 12 Green",
+			"pos": [
+				-3359,
+				-182,
+				92
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m245",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 6 Green",
+			"pos": [
+				-3604,
+				1278,
+				98
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m246",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 7 Tee",
+			"pos": [
+				-3624,
+				1275,
+				90
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m247",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 16 Green",
+			"pos": [
+				-3063,
+				18,
+				98
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m248",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 6 Tee",
+			"pos": [
+				-3328,
+				1238,
+				94
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m249",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 17 Tee",
+			"pos": [
+				-3091,
+				59,
+				74
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m250",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 14 Green",
+			"pos": [
+				-2889,
+				-518,
+				69
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m251",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 10 Green",
+			"pos": [
+				-3595,
+				189,
+				75
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m252",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 5 Tee",
+			"pos": [
+				-3326,
+				1394,
+				65
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m253",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 1 Green",
+			"pos": [
+				-2633,
+				1154,
+				71
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m254",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 13 Green",
+			"pos": [
+				-3209,
+				-754,
+				89
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m255",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 13 Tee",
+			"pos": [
+				-3361,
+				-232,
+				90
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m256",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 2 Green",
+			"pos": [
+				-2730,
+				1176,
+				89
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m257",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 12 Tee",
+			"pos": [
+				-3811,
+				-129,
+				95
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m258",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 10 Tee",
+			"pos": [
+				-3617,
+				601,
+				72
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m259",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 4 Green",
+			"pos": [
+				-3298,
+				1372,
+				71
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m260",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 8 Green",
+			"pos": [
+				-3887,
+				1163,
+				69
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m261",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 9 Green",
+			"pos": [
+				-3640,
+				635,
+				76
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m262",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 14 Tee",
+			"pos": [
+				-3184,
+				-765,
+				79
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m263",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 11 Tee",
+			"pos": [
+				-3626,
+				212,
+				95
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m264",
+			"group": "golfHoles",
+			"world": "world",
+			"title": "Hole 16 Tee",
+			"pos": [
+				-3032,
+				-371,
+				93
+			],
+			"icon": "redbanner.png",
+			"by": [
+				"Dinip"
+			]
+		}
+	]
+}

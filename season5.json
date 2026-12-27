@@ -1,0 +1,1130 @@
+{
+	"season": 5,
+	"updated": "2026-12-24T00:11:42.524Z",
+	"groups": [
+		{
+			"id": "bases",
+			"name": "Bases"
+		},
+		{
+			"id": "pixelart",
+			"name": "Pixelart"
+		},
+		{
+			"id": "other",
+			"name": "Other"
+		}
+	],
+	"markers": [
+		{
+			"id": "m1",
+			"group": "bases",
+			"world": "world",
+			"title": "BDubs",
+			"pos": [
+				-4217,
+				-3353,
+				120
+			],
+			"icon": "bdubs.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m2",
+			"group": "bases",
+			"world": "world",
+			"title": "Biffa",
+			"pos": [
+				2558,
+				-354,
+				64
+			],
+			"icon": "biffa.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m3",
+			"group": "bases",
+			"world": "world",
+			"title": "cubfan135",
+			"pos": [
+				2257,
+				-4303,
+				64
+			],
+			"icon": "cub.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m4",
+			"group": "bases",
+			"world": "world",
+			"title": "DocM77",
+			"pos": [
+				-4322,
+				-3537,
+				64
+			],
+			"icon": "doc.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m5",
+			"group": "bases",
+			"world": "world",
+			"title": "Etho",
+			"pos": [
+				-4128,
+				-3098,
+				64
+			],
+			"icon": "etho.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m6",
+			"group": "bases",
+			"world": "world",
+			"title": "FalseSymmetry",
+			"pos": [
+				-518,
+				-764,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m7",
+			"group": "bases",
+			"world": "world",
+			"title": "GoodTimesWithScar",
+			"pos": [
+				166,
+				492,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m8",
+			"group": "bases",
+			"world": "world",
+			"title": "iJevin",
+			"pos": [
+				-640,
+				-333,
+				64
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m9",
+			"group": "bases",
+			"world": "world",
+			"title": "ImpulseSV",
+			"pos": [
+				-835,
+				376,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m10",
+			"group": "bases",
+			"world": "world",
+			"title": "iskall85",
+			"pos": [
+				2562,
+				1019,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m11",
+			"group": "bases",
+			"world": "world",
+			"title": "JoeHills",
+			"pos": [
+				985,
+				-905,
+				64
+			],
+			"icon": "joe.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m12",
+			"group": "bases",
+			"world": "world",
+			"title": "Mumbo",
+			"pos": [
+				1190,
+				-1306,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m13",
+			"group": "bases",
+			"world": "world",
+			"title": "PythonGB",
+			"pos": [
+				-20,
+				-621,
+				64
+			],
+			"icon": "python.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m14",
+			"group": "bases",
+			"world": "world",
+			"title": "Rendog",
+			"pos": [
+				2306,
+				1200,
+				64
+			],
+			"icon": "rendog.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m15",
+			"group": "bases",
+			"world": "world",
+			"title": "Stressmonster101",
+			"pos": [
+				-2184,
+				-1083,
+				64
+			],
+			"icon": "stress.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m16",
+			"group": "bases",
+			"world": "world",
+			"title": "TangoTek",
+			"pos": [
+				443,
+				-69,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m17",
+			"group": "bases",
+			"world": "world",
+			"title": "TFC",
+			"pos": [
+				-2063,
+				-62,
+				64
+			],
+			"icon": "tfc.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m18",
+			"group": "bases",
+			"world": "world",
+			"title": "VintageBeef",
+			"pos": [
+				-4544,
+				-3009,
+				64
+			],
+			"icon": "beef.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m19",
+			"group": "bases",
+			"world": "world",
+			"title": "WelsKnight",
+			"pos": [
+				-281,
+				34,
+				64
+			],
+			"icon": "wels.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m20",
+			"group": "bases",
+			"world": "world",
+			"title": "xBCrafted",
+			"pos": [
+				11805,
+				12084,
+				64
+			],
+			"icon": "xb.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m21",
+			"group": "bases",
+			"world": "world",
+			"title": "Xisuma",
+			"pos": [
+				-995,
+				-758,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m22",
+			"group": "bases",
+			"world": "world",
+			"title": "Zedaph",
+			"pos": [
+				1170,
+				-648,
+				64
+			],
+			"icon": "zedaph.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m23",
+			"group": "bases",
+			"world": "world",
+			"title": "ZombieCleo",
+			"pos": [
+				-368,
+				-1910,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m24",
+			"group": "pixelart",
+			"world": "world",
+			"title": "cubfan135",
+			"pos": [
+				1530,
+				-3618,
+				64
+			],
+			"icon": "cub.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m25",
+			"group": "pixelart",
+			"world": "world",
+			"title": "FalseSymmetry",
+			"pos": [
+				371,
+				-1514,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m26",
+			"group": "pixelart",
+			"world": "world",
+			"title": "Mumbo",
+			"pos": [
+				772,
+				-2363,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m27",
+			"group": "pixelart",
+			"world": "world",
+			"title": "Stressmonster101",
+			"pos": [
+				-2743,
+				-1275,
+				64
+			],
+			"icon": "stress.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m28",
+			"group": "other",
+			"world": "world",
+			"title": "Castle Ravenloft",
+			"pos": [
+				843,
+				-1042,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m29",
+			"group": "other",
+			"world": "world",
+			"title": "cub's Charged Creeper Farm",
+			"pos": [
+				5133,
+				-2314,
+				64
+			],
+			"icon": "cub.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m30",
+			"group": "other",
+			"world": "world",
+			"title": "cub's Slime Farm",
+			"pos": [
+				1539,
+				-4066,
+				64
+			],
+			"icon": "cub.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m31",
+			"group": "other",
+			"world": "world",
+			"title": "cub's Witchfarm",
+			"pos": [
+				3219,
+				-4013,
+				64
+			],
+			"icon": "cub.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m32",
+			"group": "other",
+			"world": "world",
+			"title": "Gaming District",
+			"pos": [
+				469,
+				-1020,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m33",
+			"group": "other",
+			"world": "world",
+			"title": "Hermit Hollows",
+			"pos": [
+				88,
+				-130,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m34",
+			"group": "other",
+			"world": "world",
+			"title": "Jurrasic Park Prank",
+			"pos": [
+				-4574,
+				-3586,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m35",
+			"group": "other",
+			"world": "world",
+			"title": "Lake of Life",
+			"pos": [
+				1205,
+				-535,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m36",
+			"group": "other",
+			"world": "world",
+			"title": "MobaLisa",
+			"pos": [
+				-399,
+				2333,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m37",
+			"group": "other",
+			"world": "world",
+			"title": "Mumbo's Slimefarm",
+			"pos": [
+				2391,
+				-295,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m38",
+			"group": "other",
+			"world": "world",
+			"title": "Spawn Island",
+			"pos": [
+				-1153,
+				1062,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m39",
+			"group": "other",
+			"world": "world",
+			"title": "TNT-Land",
+			"pos": [
+				668,
+				-1739,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m40",
+			"group": "other",
+			"world": "world",
+			"title": "X's Witch Farm",
+			"pos": [
+				-2321,
+				-409,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m41",
+			"group": "other",
+			"world": "world",
+			"title": "Hermit Graves 2",
+			"pos": [
+				-2463,
+				-509,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m42",
+			"group": "other",
+			"world": "world",
+			"title": "Unused MobaLisa 2.0 location",
+			"pos": [
+				4470,
+				1200,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m43",
+			"group": "other",
+			"world": "world",
+			"title": "Revolution HQ",
+			"pos": [
+				-34,
+				4572,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m44",
+			"group": "other",
+			"world": "world",
+			"title": "Build competition site",
+			"pos": [
+				2931,
+				-533,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m45",
+			"group": "other",
+			"world": "world",
+			"title": "Aerial Sheep Service",
+			"pos": [
+				1035,
+				-373,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m46",
+			"group": "other",
+			"world": "world",
+			"title": "Parrot farm, ocelot farm",
+			"pos": [
+				-5645,
+				420,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m47",
+			"group": "other",
+			"world": "world",
+			"title": "NHO End Portal item duplicator",
+			"pos": [
+				-4516,
+				457,
+				64
+			],
+			"icon": "doc.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m48",
+			"group": "other",
+			"world": "world",
+			"title": "Patron Colosseum",
+			"pos": [
+				-332,
+				-3230,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m49",
+			"group": "other",
+			"world": "world",
+			"title": "Remodeled ocean monument",
+			"pos": [
+				-968,
+				-184,
+				64
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m50",
+			"group": "other",
+			"world": "world",
+			"title": "Crystal Lake",
+			"pos": [
+				-188,
+				-2066,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m51",
+			"group": "other",
+			"world": "world",
+			"title": "Mining desert",
+			"pos": [
+				-1781,
+				-2293,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m52",
+			"group": "other",
+			"world": "world",
+			"title": "OHO secret AFK fish farm",
+			"pos": [
+				-4560,
+				-3594,
+				64
+			],
+			"icon": "biffa.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m53",
+			"group": "other",
+			"world": "world",
+			"title": "NHO arena",
+			"pos": [
+				-4300,
+				-3455,
+				64
+			],
+			"icon": "bdubs.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m54",
+			"group": "other",
+			"world": "world",
+			"title": "NHO map room/HQ",
+			"pos": [
+				-4380,
+				-3535,
+				64
+			],
+			"icon": "beef.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m55",
+			"group": "other",
+			"world": "world",
+			"title": "Ice farm",
+			"pos": [
+				2033,
+				-2288,
+				64
+			],
+			"icon": "cub.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m56",
+			"group": "other",
+			"world": "world",
+			"title": "End Portal room",
+			"pos": [
+				2345,
+				-100,
+				64
+			],
+			"icon": "wels.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m57",
+			"group": "other",
+			"world": "world",
+			"title": "Assault Course",
+			"pos": [
+				-105,
+				-509,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m58",
+			"group": "other",
+			"world": "world",
+			"title": "Slime farm",
+			"pos": [
+				-1530,
+				-1900,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m59",
+			"group": "other",
+			"world": "world",
+			"title": "Squid farm",
+			"pos": [
+				-2286,
+				3400,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m60",
+			"group": "other",
+			"world": "world",
+			"title": "Sand squid",
+			"pos": [
+				11380,
+				11650,
+				64
+			],
+			"icon": "xb.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m61",
+			"group": "other",
+			"world": "world",
+			"title": "Mansion of the Pythonator",
+			"pos": [
+				-188,
+				-785,
+				64
+			],
+			"icon": "python.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m62",
+			"group": "other",
+			"world": "world",
+			"title": "Iron farm",
+			"pos": [
+				772,
+				-225,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m63",
+			"group": "other",
+			"world": "world",
+			"title": "Nether Wart farm-inator",
+			"pos": [
+				725,
+				-179,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m64",
+			"group": "other",
+			"world": "world",
+			"title": "Wither Skeleton farm (Nether)",
+			"pos": [
+				120,
+				630,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m65",
+			"group": "other",
+			"world": "world",
+			"title": "Ghast farm (Nether)",
+			"pos": [
+				-150,
+				430,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m66",
+			"group": "other",
+			"world": "world",
+			"title": "Etho's base (not Nexus)",
+			"pos": [
+				-4259,
+				-3747,
+				64
+			],
+			"icon": "etho.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m67",
+			"group": "other",
+			"world": "world",
+			"title": "Beef's base (not castle)",
+			"pos": [
+				-4363,
+				-3504,
+				64
+			],
+			"icon": "beef.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m68",
+			"group": "other",
+			"world": "world",
+			"title": "La Revolution machine",
+			"pos": [
+				-3975,
+				-3535,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m69",
+			"group": "other",
+			"world": "world",
+			"title": "MobaLisa 2.0 Quarry",
+			"pos": [
+				-241,
+				2059,
+				64
+			],
+			"icon": "rendog.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m70",
+			"group": "other",
+			"world": "world",
+			"title": "Hissing room",
+			"pos": [
+				-970,
+				-1000,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m71",
+			"group": "other",
+			"world": "world",
+			"title": "Nibbles and Bentley",
+			"pos": [
+				818,
+				1099,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m72",
+			"group": "other",
+			"world": "world",
+			"title": "Spawn island",
+			"pos": [
+				1153,
+				1078,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m73",
+			"group": "other",
+			"world": "world",
+			"title": "Command blocks",
+			"pos": [
+				1153,
+				1078,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m74",
+			"group": "other",
+			"world": "world",
+			"title": "Anvil that reached orbit",
+			"pos": [
+				90,
+				164,
+				64
+			],
+			"icon": "cub.png",
+			"by": [
+				"Dinip"
+			]
+		}
+	]
+}

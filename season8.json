@@ -1,0 +1,1333 @@
+{
+	"season": 8,
+	"updated": "2026-12-24T00:11:42.535Z",
+	"groups": [
+		{
+			"id": "bases",
+			"name": "Bases"
+		},
+		{
+			"id": "minigames",
+			"name": "Minigames"
+		},
+		{
+			"id": "farms",
+			"name": "Outlying Farms"
+		},
+		{
+			"id": "shops",
+			"name": "Shops"
+		},
+		{
+			"id": "other",
+			"name": "Other"
+		}
+	],
+	"markers": [
+		{
+			"id": "m1",
+			"group": "bases",
+			"world": "world",
+			"title": "Bdubs' Moon",
+			"pos": [
+				1465,
+				10,
+				73
+			],
+			"icon": "bdubs.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m2",
+			"group": "bases",
+			"world": "world",
+			"title": "The Prawn (Beef's base)",
+			"pos": [
+				895,
+				-30,
+				75
+			],
+			"icon": "beef.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m3",
+			"group": "bases",
+			"world": "world",
+			"title": "Cleo and Joe's base",
+			"pos": [
+				943,
+				1312,
+				82
+			],
+			"icon": "cleo-joe.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m4",
+			"group": "bases",
+			"world": "world",
+			"title": "Cub's Dripstone Canyon",
+			"pos": [
+				1175,
+				-605,
+				64
+			],
+			"icon": "cub.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m5",
+			"group": "bases",
+			"world": "world",
+			"title": "Doc and Ren's starter bus",
+			"pos": [
+				425,
+				-130,
+				64
+			],
+			"icon": "doc-rendog.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m6",
+			"group": "bases",
+			"world": "world",
+			"title": "Etho and Iskall's base",
+			"pos": [
+				523,
+				771,
+				154
+			],
+			"icon": "etho-iskall.png",
+			"by": [
+				"Joesv"
+			]
+		},
+		{
+			"id": "m7",
+			"group": "bases",
+			"world": "world",
+			"title": "False's starter base",
+			"pos": [
+				725,
+				465,
+				75
+			],
+			"icon": "false.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m8",
+			"group": "bases",
+			"world": "world",
+			"title": "Gemini's Cottagecore House",
+			"pos": [
+				560,
+				172,
+				70
+			],
+			"icon": "gemini.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m9",
+			"group": "bases",
+			"world": "world",
+			"title": "Grian's starter base",
+			"pos": [
+				888,
+				-700,
+				64
+			],
+			"icon": "grian.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m10",
+			"group": "bases",
+			"world": "world",
+			"title": "Grian's Diagon Alley-inspired base",
+			"pos": [
+				965,
+				-820,
+				64
+			],
+			"icon": "grian.png",
+			"by": [
+				"WeirdAlex03"
+			]
+		},
+		{
+			"id": "m11",
+			"group": "bases",
+			"world": "world",
+			"title": "Hypno's starter base",
+			"pos": [
+				1416,
+				1417,
+				64
+			],
+			"icon": "hypno.png",
+			"by": [
+				"TimeStop12"
+			]
+		},
+		{
+			"id": "m12",
+			"group": "bases",
+			"world": "world",
+			"title": "iJevin's starter base",
+			"pos": [
+				950,
+				500,
+				64
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m13",
+			"group": "bases",
+			"world": "world",
+			"title": "Impulse's starter base",
+			"pos": [
+				810,
+				-700,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m14",
+			"group": "bases",
+			"world": "world",
+			"title": "Impulse's Factory",
+			"pos": [
+				710,
+				-800,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"WeirdAlex03"
+			]
+		},
+		{
+			"id": "m15",
+			"group": "bases",
+			"world": "world",
+			"title": "Keralis' island",
+			"pos": [
+				1475,
+				175,
+				64
+			],
+			"icon": "keralis.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m16",
+			"group": "bases",
+			"world": "world",
+			"title": "Mumbo's tiny house/Treesa",
+			"pos": [
+				835,
+				-715,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m17",
+			"group": "bases",
+			"world": "world",
+			"title": "Mumbo's Sustainable Utopia",
+			"pos": [
+				850,
+				-860,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"WeirdAlex03"
+			]
+		},
+		{
+			"id": "m18",
+			"group": "bases",
+			"world": "world",
+			"title": "Pearl's starter base",
+			"pos": [
+				850,
+				-622,
+				64
+			],
+			"icon": "pearl.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m19",
+			"group": "bases",
+			"world": "world",
+			"title": "Pearl's mountains",
+			"pos": [
+				1030,
+				-760,
+				64
+			],
+			"icon": "pearl.png",
+			"by": [
+				"moltenwolfcub"
+			]
+		},
+		{
+			"id": "m20",
+			"group": "bases",
+			"world": "world",
+			"title": "Scar's starter base",
+			"pos": [
+				900,
+				-630,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m21",
+			"group": "bases",
+			"world": "world",
+			"title": "Scar's snow-capped peaks",
+			"pos": [
+				990,
+				-815,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"moltenwolfcub"
+			]
+		},
+		{
+			"id": "m22",
+			"group": "bases",
+			"world": "world",
+			"title": "Stress' ravine",
+			"pos": [
+				835,
+				101,
+				55
+			],
+			"icon": "stress.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m23",
+			"group": "bases",
+			"world": "world",
+			"title": "Tango's starter base",
+			"pos": [
+				1350,
+				80,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m24",
+			"group": "bases",
+			"world": "world",
+			"title": "Tinfoil Chef's Tower",
+			"pos": [
+				1230,
+				-970,
+				64
+			],
+			"icon": "tfc.png",
+			"by": [
+				"LiedewijRoos"
+			]
+		},
+		{
+			"id": "m25",
+			"group": "bases",
+			"world": "world",
+			"title": "Welsknight's starter base",
+			"pos": [
+				-303,
+				-310,
+				73
+			],
+			"icon": "wels.png",
+			"by": [
+				"Joesv"
+			]
+		},
+		{
+			"id": "m26",
+			"group": "bases",
+			"world": "world",
+			"title": "xB's starter base",
+			"pos": [
+				1650,
+				1500,
+				70
+			],
+			"icon": "xb.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m27",
+			"group": "bases",
+			"world": "world",
+			"title": "EvilXisuma's Tower of Terror",
+			"pos": [
+				1300,
+				-310,
+				90
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m28",
+			"group": "bases",
+			"world": "world",
+			"title": "Xisuma's starter base",
+			"pos": [
+				1590,
+				-265,
+				75
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m29",
+			"group": "bases",
+			"world": "world",
+			"title": "Zedaph's laboratory",
+			"pos": [
+				1750,
+				625,
+				80
+			],
+			"icon": "zedaph.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m30",
+			"group": "minigames",
+			"world": "world",
+			"title": "Horse Course",
+			"pos": [
+				1190,
+				510,
+				64
+			],
+			"icon": "bdubs-etho.png",
+			"by": [
+				"AamerQa"
+			]
+		},
+		{
+			"id": "m31",
+			"group": "minigames",
+			"world": "world",
+			"title": "Cubfan's Leaf Spleef",
+			"pos": [
+				1131,
+				90,
+				-301
+			],
+			"icon": "cub.png",
+			"by": [
+				"itskdog"
+			]
+		},
+		{
+			"id": "m32",
+			"group": "minigames",
+			"world": "world",
+			"title": "Gemini's parkour challenge",
+			"pos": [
+				537,
+				158,
+				25
+			],
+			"icon": "gemini.png",
+			"by": [
+				"jaidenwombat"
+			]
+		},
+		{
+			"id": "m33",
+			"group": "minigames",
+			"world": "world",
+			"title": "Tegg",
+			"pos": [
+				853,
+				-724,
+				64
+			],
+			"icon": "grian.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m34",
+			"group": "minigames",
+			"world": "world",
+			"title": "Yes Wings Club",
+			"pos": [
+				-56,
+				466,
+				64
+			],
+			"icon": "impulse-wels.png",
+			"by": [
+				"swerleybird"
+			]
+		},
+		{
+			"id": "m35",
+			"group": "minigames",
+			"world": "world",
+			"title": "Iskall's No Wings Club",
+			"pos": [
+				540,
+				760,
+				121
+			],
+			"icon": "iskall.png",
+			"by": [
+				"AamerQa"
+			]
+		},
+		{
+			"id": "m36",
+			"group": "farms",
+			"world": "world",
+			"title": "Snow Bowl",
+			"pos": [
+				1035,
+				-1565,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"WeirdAlex03"
+			]
+		},
+		{
+			"id": "m37",
+			"group": "farms",
+			"world": "world",
+			"title": "Cleo's Graveyard (bee farm)",
+			"pos": [
+				1000,
+				1220,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m38",
+			"group": "farms",
+			"world": "world",
+			"title": "Cubfan's Leaf Spleef",
+			"pos": [
+				1131,
+				90,
+				-301
+			],
+			"icon": "cub.png",
+			"by": [
+				"itskdog"
+			]
+		},
+		{
+			"id": "m39",
+			"group": "farms",
+			"world": "world",
+			"title": "Doc's Shulker Farm (overworld side)",
+			"pos": [
+				55,
+				-290,
+				64
+			],
+			"icon": "doc.png",
+			"by": [
+				"WeirdAlex03"
+			]
+		},
+		{
+			"id": "m40",
+			"group": "farms",
+			"world": "world",
+			"title": "RenDoc Industrial District",
+			"pos": [
+				-4930,
+				-290,
+				64
+			],
+			"icon": "doc-rendog.png",
+			"by": [
+				"WeirdAlex03"
+			]
+		},
+		{
+			"id": "m41",
+			"group": "farms",
+			"world": "world",
+			"title": "Etho's drowned farm",
+			"pos": [
+				180,
+				555,
+				64
+			],
+			"icon": "etho.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m42",
+			"group": "farms",
+			"world": "world",
+			"title": "Grian's Villager Trading Area",
+			"pos": [
+				975,
+				-870,
+				36
+			],
+			"icon": "grian.png",
+			"by": [
+				"LiedewijRoos"
+			]
+		},
+		{
+			"id": "m43",
+			"group": "farms",
+			"world": "world",
+			"title": "Horse Head Farms",
+			"pos": [
+				1591,
+				1271,
+				64
+			],
+			"icon": "hypno-xb.png",
+			"by": [
+				"LiedewijRoos"
+			]
+		},
+		{
+			"id": "m44",
+			"group": "farms",
+			"world": "world",
+			"title": "Impulse's hostile mob farm",
+			"pos": [
+				760,
+				-1200,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m45",
+			"group": "farms",
+			"world": "world",
+			"title": "Iskall's guardian farm",
+			"pos": [
+				128,
+				1232,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"WeirdAlex03"
+			]
+		},
+		{
+			"id": "m46",
+			"group": "farms",
+			"world": "world",
+			"title": "Stress's flower forest <3",
+			"pos": [
+				-1240,
+				1050,
+				64
+			],
+			"icon": "stress.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m47",
+			"group": "farms",
+			"world": "world",
+			"title": "Tango's honey farm",
+			"pos": [
+				1304,
+				47,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Xhelphin"
+			]
+		},
+		{
+			"id": "m48",
+			"group": "farms",
+			"world": "world",
+			"title": "Tango's copper farm",
+			"pos": [
+				1800,
+				200,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m49",
+			"group": "farms",
+			"world": "world",
+			"title": "Wels's sugarcane farm",
+			"pos": [
+				-1570,
+				-220,
+				64
+			],
+			"icon": "wels.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m50",
+			"group": "farms",
+			"world": "world",
+			"title": "X's witch farm",
+			"pos": [
+				-760,
+				-2264,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"WeirdAlex03"
+			]
+		},
+		{
+			"id": "m51",
+			"group": "shops",
+			"world": "world",
+			"title": "Big Eyes Pass N' Gas",
+			"pos": [
+				950,
+				-430,
+				64
+			],
+			"icon": "bigeye.png",
+			"by": [
+				"AamerQa"
+			]
+		},
+		{
+			"id": "m52",
+			"group": "shops",
+			"world": "world",
+			"title": "Big Eyes Pass N' Gas",
+			"pos": [
+				1073,
+				215,
+				64
+			],
+			"icon": "bigeye.png",
+			"by": [
+				"AamerQa"
+			]
+		},
+		{
+			"id": "m53",
+			"group": "shops",
+			"world": "world",
+			"title": "Big Eyes Pass N' Gas",
+			"pos": [
+				550,
+				240,
+				64
+			],
+			"icon": "bigeye.png",
+			"by": [
+				"AamerQa"
+			]
+		},
+		{
+			"id": "m54",
+			"group": "shops",
+			"world": "world",
+			"title": "Big Eyes Pass N' Gas",
+			"pos": [
+				130,
+				190,
+				64
+			],
+			"icon": "bigeye.png",
+			"by": [
+				"AamerQa"
+			]
+		},
+		{
+			"id": "m55",
+			"group": "shops",
+			"world": "world",
+			"title": "Big Eyes Pass N' Gas",
+			"pos": [
+				650,
+				650,
+				64
+			],
+			"icon": "bigeye.png",
+			"by": [
+				"AamerQa"
+			]
+		},
+		{
+			"id": "m56",
+			"group": "shops",
+			"world": "world",
+			"title": "Big Eyes Pass N' Gas",
+			"pos": [
+				1030,
+				1130,
+				64
+			],
+			"icon": "bigeye.png",
+			"by": [
+				"AamerQa"
+			]
+		},
+		{
+			"id": "m57",
+			"group": "shops",
+			"world": "world",
+			"title": "Octagon Inc. Island",
+			"pos": [
+				500,
+				-480,
+				64
+			],
+			"icon": "doc-rendog.png",
+			"by": [
+				"WeirdAlex03"
+			]
+		},
+		{
+			"id": "m58",
+			"group": "shops",
+			"world": "world",
+			"title": "Cubfan's Slime Shop",
+			"pos": [
+				1346,
+				61,
+				-566
+			],
+			"icon": "cub.png",
+			"by": [
+				"itskdog"
+			]
+		},
+		{
+			"id": "m59",
+			"group": "shops",
+			"world": "world",
+			"title": "The Original G-Train",
+			"pos": [
+				867,
+				-680,
+				64
+			],
+			"icon": "grian.png",
+			"by": [
+				"Xhelphin"
+			]
+		},
+		{
+			"id": "m60",
+			"group": "shops",
+			"world": "world",
+			"title": "The G-Train",
+			"pos": [
+				955,
+				-745,
+				64
+			],
+			"icon": "grian.png",
+			"by": [
+				"WeirdAlex03"
+			]
+		},
+		{
+			"id": "m61",
+			"group": "shops",
+			"world": "world",
+			"title": "iSOAR",
+			"pos": [
+				827,
+				-558,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"AamerQa"
+			]
+		},
+		{
+			"id": "m62",
+			"group": "shops",
+			"world": "world",
+			"title": "Joe's Flower Stall",
+			"pos": [
+				1007,
+				1242,
+				64
+			],
+			"icon": "joe.png",
+			"by": [
+				"Xhelphin"
+			]
+		},
+		{
+			"id": "m63",
+			"group": "shops",
+			"world": "world",
+			"title": "Harmless Harvests",
+			"pos": [
+				805,
+				-715,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"WeirdAlex03"
+			]
+		},
+		{
+			"id": "m64",
+			"group": "shops",
+			"world": "world",
+			"title": "Potato Boy Tater Vendor",
+			"pos": [
+				853,
+				-714,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"LiedewijRoos"
+			]
+		},
+		{
+			"id": "m65",
+			"group": "shops",
+			"world": "world",
+			"title": "Potato Boy Tater Vendor",
+			"pos": [
+				1362,
+				129,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"LiedewijRoos"
+			]
+		},
+		{
+			"id": "m66",
+			"group": "shops",
+			"world": "world",
+			"title": "Potato Boy Tater Vendor",
+			"pos": [
+				538,
+				781,
+				154
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"LiedewijRoos"
+			]
+		},
+		{
+			"id": "m67",
+			"group": "shops",
+			"world": "world",
+			"title": "The Book Nook",
+			"pos": [
+				825,
+				132,
+				64
+			],
+			"icon": "stress.png",
+			"by": [
+				"WeirdAlex03"
+			]
+		},
+		{
+			"id": "m68",
+			"group": "shops",
+			"world": "world",
+			"title": "Copper n Candles",
+			"pos": [
+				1352,
+				83,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Xhelphin"
+			]
+		},
+		{
+			"id": "m69",
+			"group": "shops",
+			"world": "world",
+			"title": "Glow Inc!",
+			"pos": [
+				1655,
+				1505,
+				64
+			],
+			"icon": "xb.png",
+			"by": [
+				"AamerQa"
+			]
+		},
+		{
+			"id": "m70",
+			"group": "shops",
+			"world": "world",
+			"title": "The Evil Emporium",
+			"pos": [
+				1275,
+				-255,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"WeirdAlex03"
+			]
+		},
+		{
+			"id": "m71",
+			"group": "other",
+			"world": "world",
+			"title": "(0, 0)",
+			"pos": [
+				0,
+				0,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m72",
+			"group": "other",
+			"world": "world",
+			"title": "Boatem Pole and Boatem Hole",
+			"pos": [
+				829,
+				-681,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m73",
+			"group": "other",
+			"world": "world",
+			"title": "Boatem Diamond Hourglasses",
+			"pos": [
+				904,
+				-786,
+				65
+			],
+			"icon": "poi.png",
+			"by": [
+				"ryan-huang1"
+			]
+		},
+		{
+			"id": "m74",
+			"group": "other",
+			"world": "world",
+			"title": "Deadman Bay named after Henry Deadman",
+			"pos": [
+				1443,
+				762,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"SirRippovMaple"
+			]
+		},
+		{
+			"id": "m75",
+			"group": "other",
+			"world": "world",
+			"title": "Hermatrix first solution",
+			"pos": [
+				1534,
+				-266,
+				21
+			],
+			"icon": "poi.png",
+			"by": [
+				"LiedewijRoos"
+			]
+		},
+		{
+			"id": "m76",
+			"group": "other",
+			"world": "world",
+			"title": "Hermatrix \"L\" book coords",
+			"pos": [
+				-1546,
+				-2548,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"WeirdAlex03"
+			]
+		},
+		{
+			"id": "m77",
+			"group": "other",
+			"world": "world",
+			"title": "Spawn",
+			"pos": [
+				135,
+				163,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m78",
+			"group": "other",
+			"world": "world",
+			"title": "Cubfan's Final Tegg Puzzle",
+			"pos": [
+				1123,
+				40,
+				-545
+			],
+			"icon": "cub.png",
+			"by": [
+				"itskdog"
+			]
+		},
+		{
+			"id": "m79",
+			"group": "other",
+			"world": "world",
+			"title": "Goatem Pole",
+			"pos": [
+				740,
+				-600,
+				64
+			],
+			"icon": "doc-rendog.png",
+			"by": [
+				"Xhelphin"
+			]
+		},
+		{
+			"id": "m80",
+			"group": "other",
+			"world": "world",
+			"title": "Goat sanctuary",
+			"pos": [
+				765,
+				-520,
+				64
+			],
+			"icon": "doc-rendog.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m81",
+			"group": "other",
+			"world": "world",
+			"title": "Doc's Cursed Chunk",
+			"pos": [
+				280,
+				-184,
+				64
+			],
+			"icon": "doc.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m82",
+			"group": "other",
+			"world": "world",
+			"title": "Grian's Observatory",
+			"pos": [
+				997,
+				-833,
+				150
+			],
+			"icon": "grian.png",
+			"by": [
+				"ryan-huang1"
+			]
+		},
+		{
+			"id": "m83",
+			"group": "other",
+			"world": "world",
+			"title": "Mumbo's Moon Missles",
+			"pos": [
+				769,
+				-776,
+				66
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"ryan-huang1"
+			]
+		},
+		{
+			"id": "m84",
+			"group": "other",
+			"world": "world",
+			"title": "Tango's horse breeding area",
+			"pos": [
+				1225,
+				530,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m85",
+			"group": "other",
+			"world": "world",
+			"title": "Tango's turtle breeding area",
+			"pos": [
+				950,
+				921,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"LiedewijRoos"
+			]
+		},
+		{
+			"id": "m86",
+			"group": "other",
+			"world": "world",
+			"title": "Tango's Bedrock Service",
+			"pos": [
+				790,
+				-740,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m87",
+			"group": "other",
+			"world": "world",
+			"title": "TFC's One Night Stand",
+			"pos": [
+				976,
+				-267,
+				65
+			],
+			"icon": "tfc.png",
+			"by": [
+				"SirRippovMaple"
+			]
+		}
+	]
+}

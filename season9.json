@@ -1,0 +1,1292 @@
+{
+	"season": 9,
+	"updated": "2026-12-24T00:11:44.497Z",
+	"groups": [
+		{
+			"id": "starters",
+			"name": "Starter Bases"
+		},
+		{
+			"id": "bases",
+			"name": "Main Bases"
+		},
+		{
+			"id": "minigames",
+			"name": "Minigames"
+		},
+		{
+			"id": "farms",
+			"name": "Farms"
+		},
+		{
+			"id": "shops",
+			"name": "Shops"
+		},
+		{
+			"id": "other",
+			"name": "Other"
+		}
+	],
+	"markers": [
+		{
+			"id": "m1",
+			"group": "starters",
+			"world": "world",
+			"title": "Bdubs's Monolith",
+			"pos": [
+				-1800,
+				1900,
+				80
+			],
+			"icon": "bdubs.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m2",
+			"group": "starters",
+			"world": "world",
+			"title": "The Tree of Whimsy",
+			"pos": [
+				-1850,
+				1910,
+				80
+			],
+			"icon": "bdubs.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m3",
+			"group": "starters",
+			"world": "world",
+			"title": "Beef's starter base",
+			"pos": [
+				-1746,
+				1589,
+				71
+			],
+			"icon": "beef.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m4",
+			"group": "starters",
+			"world": "world",
+			"title": "Cleo's starter base",
+			"pos": [
+				-1750,
+				1895,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m5",
+			"group": "starters",
+			"world": "world",
+			"title": "Cub and Ren's Pie Factory",
+			"pos": [
+				-1863,
+				1572,
+				70
+			],
+			"icon": "cub-rendog.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m6",
+			"group": "starters",
+			"world": "world",
+			"title": "Doc's starter base",
+			"pos": [
+				-1805,
+				1750,
+				64
+			],
+			"icon": "doc.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m7",
+			"group": "starters",
+			"world": "world",
+			"title": "Etho's starter base",
+			"pos": [
+				-1831,
+				1898,
+				49
+			],
+			"icon": "etho.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m8",
+			"group": "starters",
+			"world": "world",
+			"title": "False's starter eagle",
+			"pos": [
+				-1866,
+				1632,
+				76
+			],
+			"icon": "false.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m9",
+			"group": "starters",
+			"world": "world",
+			"title": "Gem's starter tree",
+			"pos": [
+				-1632,
+				1764,
+				71
+			],
+			"icon": "gemini.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m10",
+			"group": "starters",
+			"world": "world",
+			"title": "Grian's starter base",
+			"pos": [
+				-1700,
+				1700,
+				73
+			],
+			"icon": "grian.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m11",
+			"group": "starters",
+			"world": "world",
+			"title": "Hypno's starter base",
+			"pos": [
+				-1645,
+				1470,
+				64
+			],
+			"icon": "hypno.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m12",
+			"group": "starters",
+			"world": "world",
+			"title": "Jevin's starter base",
+			"pos": [
+				-1845,
+				1730,
+				77
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m13",
+			"group": "starters",
+			"world": "world",
+			"title": "Impulse's starter base",
+			"pos": [
+				-1724,
+				1809,
+				68
+			],
+			"icon": "impulse.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m14",
+			"group": "starters",
+			"world": "world",
+			"title": "Iskall's starter base",
+			"pos": [
+				-1636,
+				1421,
+				103
+			],
+			"icon": "iskall.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m15",
+			"group": "starters",
+			"world": "world",
+			"title": "Joe's starter base",
+			"pos": [
+				-1822,
+				1793,
+				73
+			],
+			"icon": "joe.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m16",
+			"group": "starters",
+			"world": "world",
+			"title": "Keralis' starter base",
+			"pos": [
+				-1569,
+				1716,
+				64
+			],
+			"icon": "keralis.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m17",
+			"group": "starters",
+			"world": "world",
+			"title": "Mumbo's starter base",
+			"pos": [
+				-1736,
+				1652,
+				72
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m18",
+			"group": "starters",
+			"world": "world",
+			"title": "Pearl's starter base",
+			"pos": [
+				-1685,
+				1747,
+				68
+			],
+			"icon": "pearl.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m19",
+			"group": "starters",
+			"world": "world",
+			"title": "Ren's paddlesteamer",
+			"pos": [
+				-1730,
+				1630,
+				70
+			],
+			"icon": "rendog.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m20",
+			"group": "starters",
+			"world": "world",
+			"title": "Scar's starter tree",
+			"pos": [
+				-1660,
+				1660,
+				75
+			],
+			"icon": "scar.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m21",
+			"group": "starters",
+			"world": "world",
+			"title": "Stress' starter teapot",
+			"pos": [
+				-1853,
+				1520,
+				72
+			],
+			"icon": "stress.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m22",
+			"group": "starters",
+			"world": "world",
+			"title": "Tango's starter base",
+			"pos": [
+				-1676,
+				1801,
+				68
+			],
+			"icon": "tango.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m23",
+			"group": "starters",
+			"world": "world",
+			"title": "TFC's starter base",
+			"pos": [
+				-1786,
+				1535,
+				63
+			],
+			"icon": "tfc.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m24",
+			"group": "starters",
+			"world": "world",
+			"title": "Wels' starter base",
+			"pos": [
+				-1741,
+				1367,
+				69
+			],
+			"icon": "wels.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m25",
+			"group": "starters",
+			"world": "world",
+			"title": "xB's starter base",
+			"pos": [
+				-1785,
+				1458,
+				64
+			],
+			"icon": "xb.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m26",
+			"group": "starters",
+			"world": "world",
+			"title": "Xisuma's starter base",
+			"pos": [
+				-1637,
+				1550,
+				72
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m27",
+			"group": "starters",
+			"world": "world",
+			"title": "Zedaph's starter rock",
+			"pos": [
+				-1724,
+				1500,
+				66
+			],
+			"icon": "zedaph.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m28",
+			"group": "bases",
+			"world": "world",
+			"title": "Bdub's Megabase",
+			"pos": [
+				-1750,
+				2029,
+				64
+			],
+			"icon": "bdubs.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m29",
+			"group": "bases",
+			"world": "world",
+			"title": "Beef's Megabase",
+			"pos": [
+				-7092,
+				984,
+				40
+			],
+			"icon": "beef.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m30",
+			"group": "bases",
+			"world": "world",
+			"title": "Cleo's Megabase",
+			"pos": [
+				-2704,
+				2243,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m31",
+			"group": "bases",
+			"world": "world",
+			"title": "Cub's Primary Base",
+			"pos": [
+				-1654,
+				1679,
+				56
+			],
+			"icon": "cub.png",
+			"by": [
+				"BlazingImp77151"
+			]
+		},
+		{
+			"id": "m32",
+			"group": "bases",
+			"world": "world",
+			"title": "The Perimeter",
+			"pos": [
+				-1233,
+				2768,
+				66
+			],
+			"icon": "doc.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m33",
+			"group": "bases",
+			"world": "world",
+			"title": "Etho's Base",
+			"pos": [
+				-2387,
+				3377,
+				78
+			],
+			"icon": "etho.png",
+			"by": [
+				"BlazingImp77151"
+			]
+		},
+		{
+			"id": "m34",
+			"group": "bases",
+			"world": "world",
+			"title": "False's megabase",
+			"pos": [
+				-1810,
+				1055,
+				66
+			],
+			"icon": "false.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m35",
+			"group": "bases",
+			"world": "world",
+			"title": "Gem's elven megabase",
+			"pos": [
+				70,
+				1870,
+				66
+			],
+			"icon": "gemini.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m36",
+			"group": "bases",
+			"world": "world",
+			"title": "Grian's megabase (\"Dwayne\")",
+			"pos": [
+				-1027,
+				2239,
+				101
+			],
+			"icon": "grian.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m37",
+			"group": "bases",
+			"world": "world",
+			"title": "Hypno's planned megabase",
+			"pos": [
+				-525,
+				855,
+				66
+			],
+			"icon": "hypno.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m38",
+			"group": "bases",
+			"world": "world",
+			"title": "iJevin's Megabase",
+			"pos": [
+				-1224,
+				1673,
+				150
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m39",
+			"group": "bases",
+			"world": "world",
+			"title": "Impulse's dwarven city (\"The Impyre\") (underground)",
+			"pos": [
+				70,
+				1890,
+				66
+			],
+			"icon": "impulse.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m40",
+			"group": "bases",
+			"world": "world",
+			"title": "Iskall's megabase (underground)",
+			"pos": [
+				-1994,
+				1127,
+				66
+			],
+			"icon": "iskall.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m41",
+			"group": "bases",
+			"world": "world",
+			"title": "JoeHills' Pinball Machine",
+			"pos": [
+				-2295,
+				2645,
+				66
+			],
+			"icon": "joe.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m42",
+			"group": "bases",
+			"world": "world",
+			"title": "Keralis' planned megabase",
+			"pos": [
+				-100,
+				1135,
+				66
+			],
+			"icon": "keralis.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m43",
+			"group": "bases",
+			"world": "world",
+			"title": "Mumbo's Megabase",
+			"pos": [
+				-1012,
+				2112,
+				66
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m44",
+			"group": "bases",
+			"world": "world",
+			"title": "Pearl's planned megabase",
+			"pos": [
+				50,
+				1970,
+				66
+			],
+			"icon": "pearl.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m45",
+			"group": "bases",
+			"world": "world",
+			"title": "Scar's Megabase",
+			"pos": [
+				-1384,
+				2395,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m46",
+			"group": "bases",
+			"world": "world",
+			"title": "Scarland Entrance",
+			"pos": [
+				-1168,
+				2297,
+				77
+			],
+			"icon": "scar.png",
+			"by": [
+				"BlazingImp77151"
+			]
+		},
+		{
+			"id": "m47",
+			"group": "bases",
+			"world": "world",
+			"title": "Stressmonster's megabase",
+			"pos": [
+				-2075,
+				1265,
+				66
+			],
+			"icon": "stress.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m48",
+			"group": "bases",
+			"world": "world",
+			"title": "Tango's planned megabase",
+			"pos": [
+				-545,
+				2150,
+				66
+			],
+			"icon": "tango.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m49",
+			"group": "bases",
+			"world": "world",
+			"title": "xB's Megabase",
+			"pos": [
+				-506,
+				1338,
+				-43
+			],
+			"icon": "xb.png",
+			"by": [
+				"BlazingImp77151"
+			]
+		},
+		{
+			"id": "m50",
+			"group": "bases",
+			"world": "world",
+			"title": "Xisuma's planned megabase",
+			"pos": [
+				-1500,
+				600,
+				66
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m51",
+			"group": "bases",
+			"world": "world",
+			"title": "The Hole of Fame",
+			"pos": [
+				-1300,
+				1909,
+				66
+			],
+			"icon": "zedaph.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m52",
+			"group": "minigames",
+			"world": "world",
+			"title": "Bdubs' Adventures: Shroomlight Ruins",
+			"pos": [
+				-3150,
+				-3190,
+				66
+			],
+			"icon": "bdubs.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m53",
+			"group": "minigames",
+			"world": "world",
+			"title": "Easter egg hunt",
+			"pos": [
+				-1850,
+				1410,
+				66
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m54",
+			"group": "minigames",
+			"world": "world",
+			"title": "Locked Out: A Ravager's Revenge",
+			"pos": [
+				-1683,
+				1825,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m55",
+			"group": "minigames",
+			"world": "world",
+			"title": "Coppy, the copper golem",
+			"pos": [
+				-1899,
+				1406,
+				66
+			],
+			"icon": "tango.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m56",
+			"group": "minigames",
+			"world": "world",
+			"title": "Decked Out Entrance",
+			"pos": [
+				-524,
+				2058,
+				105
+			],
+			"icon": "tango.png",
+			"by": [
+				"BlazingImp77151"
+			]
+		},
+		{
+			"id": "m57",
+			"group": "minigames",
+			"world": "world",
+			"title": "Bdubs and Etho's Horse track",
+			"pos": [
+				-1707,
+				460,
+				123
+			],
+			"icon": "poi.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m58",
+			"group": "minigames",
+			"world": "world",
+			"title": "Impulse's Dunk Tank",
+			"pos": [
+				-1662,
+				270,
+				95
+			],
+			"icon": "impulse.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m59",
+			"group": "minigames",
+			"world": "world",
+			"title": "Etho's Battle Bane",
+			"pos": [
+				-1747,
+				282,
+				100
+			],
+			"icon": "etho.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m60",
+			"group": "minigames",
+			"world": "world",
+			"title": "Scar's Panda Rescue",
+			"pos": [
+				-1817,
+				58,
+				63
+			],
+			"icon": "scar.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m61",
+			"group": "minigames",
+			"world": "world",
+			"title": "Blue River Raceway",
+			"pos": [
+				-1424,
+				5899,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"BlazingImp77151"
+			]
+		},
+		{
+			"id": "m62",
+			"group": "minigames",
+			"world": "world",
+			"title": "Pearl's Bin-Go",
+			"pos": [
+				-2182,
+				1816,
+				100
+			],
+			"icon": "pearl.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m63",
+			"group": "minigames",
+			"world": "world",
+			"title": "tango's Basalt Assault",
+			"pos": [
+				-1602,
+				142,
+				100
+			],
+			"icon": "tango.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m64",
+			"group": "minigames",
+			"world": "world",
+			"title": "impulse's Derailed",
+			"pos": [
+				-1802,
+				314,
+				100
+			],
+			"icon": "impulse.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m65",
+			"group": "minigames",
+			"world": "world",
+			"title": "xisuma's Elytra Cave Course",
+			"pos": [
+				-1185,
+				1225,
+				10
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m66",
+			"group": "minigames",
+			"world": "world",
+			"title": "Bdubs Horse Pop",
+			"pos": [
+				-1755,
+				2130,
+				100
+			],
+			"icon": "bdubs.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m67",
+			"group": "minigames",
+			"world": "world",
+			"title": "cleo's Lab Escape Room",
+			"pos": [
+				-1881,
+				127,
+				194
+			],
+			"icon": "cleo.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m68",
+			"group": "minigames",
+			"world": "world",
+			"title": "xisuma's Tunnel Rats",
+			"pos": [
+				-1557,
+				-267,
+				200
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m69",
+			"group": "farms",
+			"world": "world",
+			"title": "Grian, Scar & Tango's villager farms",
+			"pos": [
+				-406,
+				2842,
+				66
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m70",
+			"group": "farms",
+			"world": "world",
+			"title": "Keralis and X's raid farm",
+			"pos": [
+				1136,
+				2112,
+				66
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m71",
+			"group": "farms",
+			"world": "world",
+			"title": "Gem's guardian farm",
+			"pos": [
+				741,
+				1300,
+				64
+			],
+			"icon": "gemini.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m72",
+			"group": "farms",
+			"world": "world",
+			"title": "Impulse's Industrial District",
+			"pos": [
+				688,
+				2188,
+				100
+			],
+			"icon": "impulse.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m73",
+			"group": "farms",
+			"world": "world",
+			"title": "iJevin's Shulker Farm",
+			"pos": [
+				-2481,
+				3587,
+				100
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m74",
+			"group": "shops",
+			"world": "world",
+			"title": "Team Rocket rocket shop",
+			"pos": [
+				-1877,
+				1387,
+				66
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m75",
+			"group": "shops",
+			"world": "world",
+			"title": "False Beans",
+			"pos": [
+				-2145,
+				1510,
+				66
+			],
+			"icon": "false.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m76",
+			"group": "shops",
+			"world": "world",
+			"title": "Grian's Entity",
+			"pos": [
+				-1746,
+				1698,
+				66
+			],
+			"icon": "grian.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m77",
+			"group": "shops",
+			"world": "world",
+			"title": "Super Wings shop",
+			"pos": [
+				-1710,
+				1465,
+				66
+			],
+			"icon": "iskall.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m78",
+			"group": "shops",
+			"world": "world",
+			"title": "Legendary Super Tommy's Carrots",
+			"pos": [
+				-1560,
+				1590,
+				66
+			],
+			"icon": "iskall.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m79",
+			"group": "shops",
+			"world": "world",
+			"title": "Scar's cookie factory",
+			"pos": [
+				-1625,
+				1625,
+				66
+			],
+			"icon": "scar.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m80",
+			"group": "other",
+			"world": "world",
+			"title": "(0, 0)",
+			"pos": [
+				0,
+				0,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m81",
+			"group": "other",
+			"world": "world",
+			"title": "Spawn",
+			"pos": [
+				-1770,
+				1525,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m82",
+			"group": "other",
+			"world": "world",
+			"title": "HHH supply tent",
+			"pos": [
+				-1770,
+				1520,
+				65
+			],
+			"icon": "poi.png",
+			"by": [
+				"Huntracony"
+			]
+		},
+		{
+			"id": "m83",
+			"group": "other",
+			"world": "world",
+			"title": "Grian's Inventory (And Grumbot)",
+			"pos": [
+				-1021,
+				2166,
+				2
+			],
+			"icon": "grian.png",
+			"by": [
+				"BlazingImp77151"
+			]
+		},
+		{
+			"id": "m84",
+			"group": "other",
+			"world": "world",
+			"title": "Cub's Inventory and Coord Guide",
+			"pos": [
+				-1775,
+				1515,
+				63
+			],
+			"icon": "cub.png",
+			"by": [
+				"BlazingImp77151"
+			]
+		}
+	]
+}

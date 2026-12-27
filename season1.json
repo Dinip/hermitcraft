@@ -1,0 +1,612 @@
+{
+	"season": 1,
+	"updated": "2026-12-24T00:11:40.368Z",
+	"groups": [
+		{
+			"id": "other",
+			"name": "Other"
+		}
+	],
+	"markers": [
+		{
+			"id": "m1",
+			"group": "other",
+			"world": "world",
+			"title": "Spawn",
+			"pos": [
+				0,
+				0,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m2",
+			"group": "other",
+			"world": "world",
+			"title": "Biffas Base",
+			"pos": [
+				-815,
+				587,
+				64
+			],
+			"icon": "biffa.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m3",
+			"group": "other",
+			"world": "world",
+			"title": "Overworld Nether Hub",
+			"pos": [
+				560,
+				-507,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m4",
+			"group": "other",
+			"world": "world",
+			"title": "Game District",
+			"pos": [
+				388,
+				-504,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m5",
+			"group": "other",
+			"world": "world",
+			"title": "Hypno's Villager Base and Iron Farm",
+			"pos": [
+				2013,
+				-2163,
+				64
+			],
+			"icon": "hypno.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m6",
+			"group": "other",
+			"world": "world",
+			"title": "Joehill's Base",
+			"pos": [
+				2249,
+				-3976,
+				64
+			],
+			"icon": "joe.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m7",
+			"group": "other",
+			"world": "world",
+			"title": "CilantroGamer's Base",
+			"pos": [
+				2313,
+				-10369,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m8",
+			"group": "other",
+			"world": "world",
+			"title": "GenerikB's Base",
+			"pos": [
+				2914,
+				-592,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m9",
+			"group": "other",
+			"world": "world",
+			"title": "Shawnvmartin's Base",
+			"pos": [
+				1202,
+				-211,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m10",
+			"group": "other",
+			"world": "world",
+			"title": "Hypno's Base",
+			"pos": [
+				16356,
+				-7432,
+				64
+			],
+			"icon": "hypno.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m11",
+			"group": "other",
+			"world": "world",
+			"title": "Hypno's Slime Farm",
+			"pos": [
+				20566,
+				-6633,
+				64
+			],
+			"icon": "hypno.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m12",
+			"group": "other",
+			"world": "world",
+			"title": "Juictra's Base",
+			"pos": [
+				3966,
+				1578,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m13",
+			"group": "other",
+			"world": "world",
+			"title": "KingDaddyDMAC's Base",
+			"pos": [
+				1056,
+				537,
+				64
+			],
+			"icon": "dmac.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m14",
+			"group": "other",
+			"world": "world",
+			"title": "Red3yz's Base",
+			"pos": [
+				2811,
+				3332,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m15",
+			"group": "other",
+			"world": "world",
+			"title": "Red3yz's Old Base",
+			"pos": [
+				1542,
+				635,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m16",
+			"group": "other",
+			"world": "world",
+			"title": "Topmass's Base",
+			"pos": [
+				219,
+				2308,
+				64
+			],
+			"icon": "topmass.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m17",
+			"group": "other",
+			"world": "world",
+			"title": "The Pixel Nerd's Base",
+			"pos": [
+				366,
+				2369,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m18",
+			"group": "other",
+			"world": "world",
+			"title": "IAmSp00n's Base",
+			"pos": [
+				305,
+				1616,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m19",
+			"group": "other",
+			"world": "world",
+			"title": "Jessassin's Base",
+			"pos": [
+				338,
+				1336,
+				64
+			],
+			"icon": "jessassin.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m20",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's Base(Avalon)",
+			"pos": [
+				5650,
+				-3326,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m21",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's Witch Farm",
+			"pos": [
+				4772,
+				-2757,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m22",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's Sheep Farm",
+			"pos": [
+				5510,
+				-3321,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m23",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's Mob Farm",
+			"pos": [
+				5585,
+				-3375,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m24",
+			"group": "other",
+			"world": "world",
+			"title": "Xisumas Mob Fighting Arena",
+			"pos": [
+				5744,
+				-3333,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m25",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's Animal Farm",
+			"pos": [
+				5702,
+				-3333,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m26",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's Ice Farm",
+			"pos": [
+				5543,
+				-3045,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m27",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's Original Wasteland's Biome",
+			"pos": [
+				4692,
+				-3156,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m28",
+			"group": "other",
+			"world": "world",
+			"title": "Aureylian's Base",
+			"pos": [
+				754,
+				-415,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m29",
+			"group": "other",
+			"world": "world",
+			"title": "Cubehamster's Community Farms",
+			"pos": [
+				655,
+				-533,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m30",
+			"group": "other",
+			"world": "world",
+			"title": " Joehill's Starter House",
+			"pos": [
+				588,
+				-515,
+				64
+			],
+			"icon": "joe.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m31",
+			"group": "other",
+			"world": "world",
+			"title": " IAmSp00n's Starter House",
+			"pos": [
+				597,
+				-517,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m32",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's Starter House",
+			"pos": [
+				610,
+				-519,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m33",
+			"group": "other",
+			"world": "world",
+			"title": "Biffa's Starter Abode",
+			"pos": [
+				587,
+				-501,
+				64
+			],
+			"icon": "biffa.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m34",
+			"group": "other",
+			"world": "world",
+			"title": "Keralis's Starter House",
+			"pos": [
+				631,
+				-468,
+				64
+			],
+			"icon": "keralis.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m35",
+			"group": "other",
+			"world": "world",
+			"title": "Keralis's Base",
+			"pos": [
+				1262,
+				-665,
+				64
+			],
+			"icon": "keralis.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m36",
+			"group": "other",
+			"world": "world",
+			"title": "Bdub's Camper Van",
+			"pos": [
+				1258,
+				-659,
+				64
+			],
+			"icon": "bdubs.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m37",
+			"group": "other",
+			"world": "world",
+			"title": "Topmass's Starter House",
+			"pos": [
+				624,
+				-502,
+				64
+			],
+			"icon": "topmass.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m38",
+			"group": "other",
+			"world": "world",
+			"title": "777static777's Starter Base",
+			"pos": [
+				665,
+				-477,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m39",
+			"group": "other",
+			"world": "world",
+			"title": "Unhost's Starter House",
+			"pos": [
+				736,
+				-501,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		},
+		{
+			"id": "m40",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's Community Farm Area",
+			"pos": [
+				672,
+				-505,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"camdendenson1"
+			]
+		}
+	]
+}

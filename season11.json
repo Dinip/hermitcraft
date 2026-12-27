@@ -1,0 +1,497 @@
+{
+	"season": 11,
+	"updated": "2026-12-24T00:11:44.496Z",
+	"groups": [
+		{
+			"id": "starters",
+			"name": "Starter Bases"
+		},
+		{
+			"id": "bases",
+			"name": "Main Bases"
+		},
+		{
+			"id": "minigames",
+			"name": "Minigames"
+		},
+		{
+			"id": "farms",
+			"name": "Farms"
+		},
+		{
+			"id": "shops",
+			"name": "Shops"
+		},
+		{
+			"id": "other",
+			"name": "Other"
+		}
+	],
+	"markers": [
+		{
+			"id": "m1",
+			"group": "starters",
+			"world": "world",
+			"title": "Beef's starter base",
+			"pos": [
+				1430,
+				720,
+				110
+			],
+			"icon": "beef.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m2",
+			"group": "starters",
+			"world": "world",
+			"title": "Cleo's starter base",
+			"pos": [
+				2300,
+				1800,
+				110
+			],
+			"icon": "cleo.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m3",
+			"group": "starters",
+			"world": "world",
+			"title": "Cub's starter base",
+			"pos": [
+				1200,
+				1200,
+				110
+			],
+			"icon": "cub2.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m4",
+			"group": "starters",
+			"world": "world",
+			"title": "Doc's starter base",
+			"pos": [
+				1100,
+				2750,
+				110
+			],
+			"icon": "doc.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m5",
+			"group": "starters",
+			"world": "world",
+			"title": "Etho's starter base",
+			"pos": [
+				1850,
+				650,
+				110
+			],
+			"icon": "etho.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m6",
+			"group": "starters",
+			"world": "world",
+			"title": "False's starter base",
+			"pos": [
+				1750,
+				1850,
+				110
+			],
+			"icon": "false.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m7",
+			"group": "starters",
+			"world": "world",
+			"title": "Gem's bridge",
+			"pos": [
+				1300,
+				1550,
+				110
+			],
+			"icon": "gemini.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m8",
+			"group": "starters",
+			"world": "world",
+			"title": "Grian's starter base",
+			"pos": [
+				1450,
+				1550,
+				64
+			],
+			"icon": "grian.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m9",
+			"group": "starters",
+			"world": "world",
+			"title": "Jevin's starter base",
+			"pos": [
+				950,
+				1200,
+				110
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m10",
+			"group": "starters",
+			"world": "world",
+			"title": "Impulse, Skizz, Tango starter",
+			"pos": [
+				680,
+				1950,
+				110
+			],
+			"icon": "impulse-skizz-tango.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m11",
+			"group": "starters",
+			"world": "world",
+			"title": "Joe's starter base",
+			"pos": [
+				2220,
+				1520,
+				110
+			],
+			"icon": "joe.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m12",
+			"group": "starters",
+			"world": "world",
+			"title": "Joel's starter base",
+			"pos": [
+				1400,
+				2470,
+				110
+			],
+			"icon": "joel.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m13",
+			"group": "starters",
+			"world": "world",
+			"title": "Mumbo's starter base",
+			"pos": [
+				1150,
+				1450,
+				110
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m14",
+			"group": "starters",
+			"world": "world",
+			"title": "Pearl's starter base",
+			"pos": [
+				2000,
+				1700,
+				110
+			],
+			"icon": "pearl.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m15",
+			"group": "starters",
+			"world": "world",
+			"title": "Ren's starter base",
+			"pos": [
+				2080,
+				2040,
+				110
+			],
+			"icon": "rendog.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m16",
+			"group": "starters",
+			"world": "world",
+			"title": "Scar's starter base",
+			"pos": [
+				1550,
+				1470,
+				110
+			],
+			"icon": "scar.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m17",
+			"group": "starters",
+			"world": "world",
+			"title": "Wels' starter base",
+			"pos": [
+				1970,
+				1440,
+				110
+			],
+			"icon": "wels.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m18",
+			"group": "starters",
+			"world": "world",
+			"title": "xB's starter base",
+			"pos": [
+				1150,
+				1120,
+				110
+			],
+			"icon": "xb.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m19",
+			"group": "starters",
+			"world": "world",
+			"title": "Xisuma's starter base",
+			"pos": [
+				1200,
+				1750,
+				66
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m20",
+			"group": "starters",
+			"world": "world",
+			"title": "Zedaph's starter base",
+			"pos": [
+				1650,
+				1250,
+				64
+			],
+			"icon": "zedaph.png",
+			"by": [
+				"akr4s1a"
+			]
+		},
+		{
+			"id": "m21",
+			"group": "starters",
+			"world": "world",
+			"title": "Keralis' starter base",
+			"pos": [
+				1465,
+				278,
+				64
+			],
+			"icon": "keralis.png",
+			"by": [
+				"ItMeCorban"
+			]
+		},
+		{
+			"id": "m22",
+			"group": "starters",
+			"world": "world",
+			"title": "Bdub's starter base",
+			"pos": [
+				2421,
+				821,
+				64
+			],
+			"icon": "bdubs2.png",
+			"by": [
+				"ItMeCorban"
+			]
+		},
+		{
+			"id": "m23",
+			"group": "bases",
+			"world": "world",
+			"title": "beef's 80's shoping mall",
+			"pos": [
+				1300,
+				600,
+				64
+			],
+			"icon": "beef.png",
+			"by": [
+				"wraycooper211-netizen"
+			]
+		},
+		{
+			"id": "m24",
+			"group": "bases",
+			"world": "world",
+			"title": "gem's castle's",
+			"pos": [
+				1200,
+				2100,
+				64
+			],
+			"icon": "gemini.png",
+			"by": [
+				"wraycooper211-netizen"
+			]
+		},
+		{
+			"id": "m25",
+			"group": "bases",
+			"world": "world",
+			"title": "grian's observatory",
+			"pos": [
+				1350,
+				1720,
+				64
+			],
+			"icon": "grian.png",
+			"by": [
+				"wraycooper211-netizen"
+			]
+		},
+		{
+			"id": "m26",
+			"group": "bases",
+			"world": "world",
+			"title": "hypno's pyramid",
+			"pos": [
+				1400,
+				850,
+				64
+			],
+			"icon": "hypno.png",
+			"by": [
+				"wraycooper211-netizen"
+			]
+		},
+		{
+			"id": "m27",
+			"group": "bases",
+			"world": "world",
+			"title": "impulse's silo",
+			"pos": [
+				660,
+				1970,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"wraycooper211-netizen"
+			]
+		},
+		{
+			"id": "m28",
+			"group": "bases",
+			"world": "world",
+			"title": "skizz's base",
+			"pos": [
+				540,
+				2000,
+				64
+			],
+			"icon": "skizz.png",
+			"by": [
+				"wraycooper211-netizen"
+			]
+		},
+		{
+			"id": "m29",
+			"group": "minigames",
+			"world": "world",
+			"title": "Shattered Plains",
+			"pos": [
+				2900,
+				400,
+				64
+			],
+			"icon": "bdubs2.png",
+			"by": [
+				"wraycooper211-netizen"
+			]
+		},
+		{
+			"id": "m30",
+			"group": "minigames",
+			"world": "world",
+			"title": "decked out 3",
+			"pos": [
+				550,
+				2400,
+				64
+			],
+			"icon": "DO3.png",
+			"by": [
+				"wraycooper211-netizen"
+			]
+		},
+		{
+			"id": "m31",
+			"group": "minigames",
+			"world": "world",
+			"title": "is that sheep looking at me",
+			"pos": [
+				1600,
+				800,
+				64
+			],
+			"icon": "zedaph.png",
+			"by": [
+				"wraycooper211-netizen"
+			]
+		}
+	]
+}

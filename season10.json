@@ -1,0 +1,1562 @@
+{
+	"season": 10,
+	"updated": "2026-12-27T14:59:17.311Z",
+	"groups": [
+		{
+			"id": "starters",
+			"name": "Starter Bases"
+		},
+		{
+			"id": "bases",
+			"name": "Main Bases"
+		},
+		{
+			"id": "minigames",
+			"name": "Minigames"
+		},
+		{
+			"id": "farms",
+			"name": "Farms"
+		},
+		{
+			"id": "shops",
+			"name": "Shops"
+		},
+		{
+			"id": "other",
+			"name": "Other"
+		}
+	],
+	"markers": [
+		{
+			"id": "m1",
+			"group": "starters",
+			"world": "world",
+			"title": "Bdubs's starter base",
+			"pos": [
+				-439,
+				-1067,
+				80
+			],
+			"icon": "bdubs2.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m2",
+			"group": "starters",
+			"world": "world",
+			"title": "Beef's home on the range",
+			"pos": [
+				-173,
+				201,
+				71
+			],
+			"icon": "beef.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m3",
+			"group": "starters",
+			"world": "world",
+			"title": "Cleo's starter base",
+			"pos": [
+				-527,
+				310,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m4",
+			"group": "starters",
+			"world": "world",
+			"title": "Cub's area",
+			"pos": [
+				-758,
+				218,
+				70
+			],
+			"icon": "cub2.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m5",
+			"group": "starters",
+			"world": "world",
+			"title": "Etho's house",
+			"pos": [
+				-877,
+				62,
+				49
+			],
+			"icon": "etho.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m6",
+			"group": "starters",
+			"world": "world",
+			"title": "False's starter base",
+			"pos": [
+				-333,
+				267,
+				76
+			],
+			"icon": "false.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m7",
+			"group": "starters",
+			"world": "world",
+			"title": "Gem's fishing boat",
+			"pos": [
+				-777,
+				-278,
+				71
+			],
+			"icon": "gemini.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m8",
+			"group": "starters",
+			"world": "world",
+			"title": "Grian's starter base",
+			"pos": [
+				-804,
+				-448,
+				73
+			],
+			"icon": "grian.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m9",
+			"group": "starters",
+			"world": "world",
+			"title": "Hypno's area",
+			"pos": [
+				41,
+				-14,
+				64
+			],
+			"icon": "hypno.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m10",
+			"group": "starters",
+			"world": "world",
+			"title": "Jevin's enchanted forest",
+			"pos": [
+				-221,
+				-172,
+				77
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m11",
+			"group": "starters",
+			"world": "world",
+			"title": "Impulse's storage building",
+			"pos": [
+				-569,
+				-375,
+				68
+			],
+			"icon": "impulse.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m12",
+			"group": "starters",
+			"world": "world",
+			"title": "Iskall's area",
+			"pos": [
+				-352,
+				103,
+				103
+			],
+			"icon": "iskall.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m13",
+			"group": "starters",
+			"world": "world",
+			"title": "Joe's tiny house",
+			"pos": [
+				-999,
+				371,
+				73
+			],
+			"icon": "joe.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m14",
+			"group": "starters",
+			"world": "world",
+			"title": "Smallishbeans' City",
+			"pos": [
+				-533,
+				-465,
+				75
+			],
+			"icon": "joel.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m15",
+			"group": "starters",
+			"world": "world",
+			"title": "Keralis' tropical base",
+			"pos": [
+				12,
+				334,
+				64
+			],
+			"icon": "keralis.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m16",
+			"group": "starters",
+			"world": "world",
+			"title": "The Mothball (Mumbo)",
+			"pos": [
+				-642,
+				-632,
+				72
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m17",
+			"group": "starters",
+			"world": "world",
+			"title": "Pearl's starter base",
+			"pos": [
+				-617,
+				-35,
+				68
+			],
+			"icon": "pearl.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m18",
+			"group": "starters",
+			"world": "world",
+			"title": "Tower of the Dog/Rubbish Dump (Rendog)",
+			"pos": [
+				-273,
+				130,
+				70
+			],
+			"icon": "rendog.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m19",
+			"group": "starters",
+			"world": "world",
+			"title": "Scar's zoo train",
+			"pos": [
+				-788,
+				-670,
+				75
+			],
+			"icon": "scar.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m20",
+			"group": "starters",
+			"world": "world",
+			"title": "Skizz Crack",
+			"pos": [
+				-686,
+				-328,
+				75
+			],
+			"icon": "skizz.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m21",
+			"group": "starters",
+			"world": "world",
+			"title": "Stress' area",
+			"pos": [
+				-412,
+				147,
+				72
+			],
+			"icon": "stress.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m22",
+			"group": "starters",
+			"world": "world",
+			"title": "Tango's starter base",
+			"pos": [
+				-706,
+				-61,
+				68
+			],
+			"icon": "tango.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m23",
+			"group": "starters",
+			"world": "world",
+			"title": "Wels' castle",
+			"pos": [
+				214,
+				-21,
+				69
+			],
+			"icon": "wels.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m24",
+			"group": "starters",
+			"world": "world",
+			"title": "xB's former base (Sold to Keralis)",
+			"pos": [
+				-83,
+				374,
+				64
+			],
+			"icon": "xb.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m25",
+			"group": "starters",
+			"world": "world",
+			"title": "Xisuma's temple",
+			"pos": [
+				-128,
+				-93,
+				72
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m26",
+			"group": "starters",
+			"world": "world",
+			"title": "Zedaph's crevice",
+			"pos": [
+				-1238,
+				-100,
+				66
+			],
+			"icon": "zedaph.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m27",
+			"group": "bases",
+			"world": "world",
+			"title": "False's base",
+			"pos": [
+				-280,
+				345,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m28",
+			"group": "bases",
+			"world": "world",
+			"title": "Gem's village",
+			"pos": [
+				-815,
+				-255,
+				64
+			],
+			"icon": "gemini.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m29",
+			"group": "bases",
+			"world": "world",
+			"title": "Jevin's castle",
+			"pos": [
+				-124,
+				-220,
+				64
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m30",
+			"group": "bases",
+			"world": "world",
+			"title": "Hermit Holmdel (Joe)",
+			"pos": [
+				540,
+				-2227,
+				64
+			],
+			"icon": "joe.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m31",
+			"group": "bases",
+			"world": "world",
+			"title": "Keralis' arctic base",
+			"pos": [
+				1668,
+				-1809,
+				64
+			],
+			"icon": "keralis.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m32",
+			"group": "bases",
+			"world": "world",
+			"title": "Mumbo's village",
+			"pos": [
+				-575,
+				-604,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m33",
+			"group": "bases",
+			"world": "world",
+			"title": "Ren's exoplanetary outpost",
+			"pos": [
+				-220,
+				77,
+				64
+			],
+			"icon": "rendog.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m34",
+			"group": "bases",
+			"world": "world",
+			"title": "Scarfari Zoo (Scar)",
+			"pos": [
+				-993,
+				-726,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m35",
+			"group": "bases",
+			"world": "world",
+			"title": "Skizz's pyramid",
+			"pos": [
+				-669,
+				-206,
+				64
+			],
+			"icon": "skizz.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m36",
+			"group": "bases",
+			"world": "world",
+			"title": "Tango's factory and airship",
+			"pos": [
+				-936,
+				-114,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m37",
+			"group": "bases",
+			"world": "world",
+			"title": "Xb's Guardian Base",
+			"pos": [
+				1167,
+				-817,
+				40
+			],
+			"icon": "xb.png",
+			"by": [
+				"MusicMan934"
+			]
+		},
+		{
+			"id": "m38",
+			"group": "bases",
+			"world": "world",
+			"title": "Pixelpulse Valley (Impulse and Bdubs)",
+			"pos": [
+				-484,
+				-287,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m39",
+			"group": "minigames",
+			"world": "world",
+			"title": "Tennis (Bdubs)",
+			"pos": [
+				-494,
+				600,
+				64
+			],
+			"icon": "bdubs.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m40",
+			"group": "minigames",
+			"world": "world",
+			"title": "Guess the Hermit (Cleo)",
+			"pos": [
+				-346,
+				665,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m41",
+			"group": "minigames",
+			"world": "world",
+			"title": "Ghasketball (Cub)",
+			"pos": [
+				-288,
+				657,
+				64
+			],
+			"icon": "cub2.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m42",
+			"group": "minigames",
+			"world": "world",
+			"title": "Pot Shot (Cub)",
+			"pos": [
+				-536,
+				675,
+				64
+			],
+			"icon": "cub2.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m43",
+			"group": "minigames",
+			"world": "world",
+			"title": "The Labyrinth",
+			"pos": [
+				731,
+				-2054,
+				64
+			],
+			"icon": "cub2.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m44",
+			"group": "minigames",
+			"world": "world",
+			"title": "Ravager Rush/Etho's froglight shop",
+			"pos": [
+				300,
+				425,
+				64
+			],
+			"icon": "etho.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m45",
+			"group": "minigames",
+			"world": "world",
+			"title": "Go Touch Grass/Impulse's grass shop",
+			"pos": [
+				581,
+				202,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m46",
+			"group": "minigames",
+			"world": "world",
+			"title": "Metro Mayhem (Impulse)",
+			"pos": [
+				-421,
+				-196,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m47",
+			"group": "minigames",
+			"world": "world",
+			"title": "The Dipple Drop (Impulse)",
+			"pos": [
+				-511,
+				-353,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m48",
+			"group": "minigames",
+			"world": "world",
+			"title": "Pearl's dye shop/Dyeduction/\"Pearldle\"",
+			"pos": [
+				577,
+				144,
+				64
+			],
+			"icon": "pearl.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m49",
+			"group": "minigames",
+			"world": "world",
+			"title": "Hungry Hermits (Tango)",
+			"pos": [
+				-443,
+				706,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m50",
+			"group": "minigames",
+			"world": "world",
+			"title": "The Tangler (Tango)",
+			"pos": [
+				-653,
+				711,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m51",
+			"group": "minigames",
+			"world": "world",
+			"title": "Mace Race (Xisuma)",
+			"pos": [
+				-358,
+				760,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m52",
+			"group": "minigames",
+			"world": "world",
+			"title": "Dodgeball (Xisuma)",
+			"pos": [
+				-286,
+				724,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m53",
+			"group": "minigames",
+			"world": "world",
+			"title": "Filming location of \"Is That Sheep Looking At Me?\"",
+			"pos": [
+				-567,
+				881,
+				64
+			],
+			"icon": "zedaph.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m54",
+			"group": "minigames",
+			"world": "world",
+			"title": "Site of the first Permitmaster",
+			"pos": [
+				543,
+				215,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m55",
+			"group": "minigames",
+			"world": "world",
+			"title": "TCG Arena",
+			"pos": [
+				-395,
+				650,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m56",
+			"group": "minigames",
+			"world": "world",
+			"title": "The Gaming District",
+			"pos": [
+				-575,
+				691,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"SirRippovMaple"
+			]
+		},
+		{
+			"id": "m57",
+			"group": "farms",
+			"world": "world",
+			"title": "Doc's swamp farms",
+			"pos": [
+				-235,
+				-4429,
+				64
+			],
+			"icon": "doc.png",
+			"by": [
+				"lochlainnible"
+			]
+		},
+		{
+			"id": "m58",
+			"group": "farms",
+			"world": "world",
+			"title": "Doc's bonemeal farm",
+			"pos": [
+				-240,
+				-5545,
+				64
+			],
+			"icon": "doc.png",
+			"by": [
+				"RedStonasPT"
+			]
+		},
+		{
+			"id": "m59",
+			"group": "farms",
+			"world": "world",
+			"title": "Keralis' dye farms",
+			"pos": [
+				8280,
+				800,
+				64
+			],
+			"icon": "keralis.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m60",
+			"group": "farms",
+			"world": "world",
+			"title": "Mumbo's slime farm",
+			"pos": [
+				170,
+				-1516,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"StravDrav"
+			]
+		},
+		{
+			"id": "m61",
+			"group": "farms",
+			"world": "world",
+			"title": "Tango's raid farm",
+			"pos": [
+				-3810,
+				-2150,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m62",
+			"group": "farms",
+			"world": "world",
+			"title": "Loglands (Xisuma)",
+			"pos": [
+				-212,
+				-331,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m63",
+			"group": "farms",
+			"world": "world",
+			"title": "Golia (Xisuma)",
+			"pos": [
+				-970,
+				-3395,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"RedStonasPT"
+			]
+		},
+		{
+			"id": "m64",
+			"group": "shops",
+			"world": "world",
+			"title": "Bdubs' potion shop",
+			"pos": [
+				574,
+				346,
+				64
+			],
+			"icon": "bdubs.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m65",
+			"group": "shops",
+			"world": "world",
+			"title": "Kitty Café (Cleo)",
+			"pos": [
+				204,
+				169,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m66",
+			"group": "shops",
+			"world": "world",
+			"title": "Cub's goat horn shop",
+			"pos": [
+				124,
+				216,
+				64
+			],
+			"icon": "cub2.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m67",
+			"group": "shops",
+			"world": "world",
+			"title": "CuBOOM Fireworks",
+			"pos": [
+				200,
+				262,
+				64
+			],
+			"icon": "cub2.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m68",
+			"group": "shops",
+			"world": "world",
+			"title": "Big Wood (Doc)",
+			"pos": [
+				289,
+				213,
+				64
+			],
+			"icon": "doc.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m69",
+			"group": "shops",
+			"world": "world",
+			"title": "Trims (Doc)",
+			"pos": [
+				342,
+				182,
+				64
+			],
+			"icon": "doc.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m70",
+			"group": "shops",
+			"world": "world",
+			"title": "Ren's beacon shop",
+			"pos": [
+				252,
+				366,
+				64
+			],
+			"icon": "rendog.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m71",
+			"group": "shops",
+			"world": "world",
+			"title": "Gem's trident shop",
+			"pos": [
+				646,
+				189,
+				64
+			],
+			"icon": "gemini.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m72",
+			"group": "shops",
+			"world": "world",
+			"title": "Jevin's mob head shop",
+			"pos": [
+				301,
+				115,
+				64
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m73",
+			"group": "shops",
+			"world": "world",
+			"title": "Keralis' candle shop",
+			"pos": [
+				78,
+				276,
+				64
+			],
+			"icon": "keralis.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m74",
+			"group": "shops",
+			"world": "world",
+			"title": "Mumbo's gold and iron shops",
+			"pos": [
+				110,
+				250,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m75",
+			"group": "shops",
+			"world": "world",
+			"title": "The Death Scar",
+			"pos": [
+				554,
+				-88,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m76",
+			"group": "shops",
+			"world": "world",
+			"title": "Twin Suns Sand",
+			"pos": [
+				383,
+				86,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m77",
+			"group": "shops",
+			"world": "world",
+			"title": "Two Tek Delay (Tango)",
+			"pos": [
+				277,
+				479,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m78",
+			"group": "shops",
+			"world": "world",
+			"title": "Sales+",
+			"pos": [
+				475,
+				175,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m79",
+			"group": "shops",
+			"world": "world",
+			"title": "Xisuma's copper shop",
+			"pos": [
+				510,
+				480,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m80",
+			"group": "shops",
+			"world": "world",
+			"title": "Joel's music shop/Mind Your Banners (Skizz)",
+			"pos": [
+				153,
+				126,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m81",
+			"group": "shops",
+			"world": "world",
+			"title": "Wool Street",
+			"pos": [
+				153,
+				383,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m82",
+			"group": "shops",
+			"world": "world",
+			"title": "Half Foods grocery store (xB and Beef)",
+			"pos": [
+				125,
+				265,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m83",
+			"group": "other",
+			"world": "world",
+			"title": "Tall Claims Court",
+			"pos": [
+				86,
+				107,
+				64
+			],
+			"icon": "bdubs2.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m84",
+			"group": "other",
+			"world": "world",
+			"title": "Doc's Skyblock",
+			"pos": [
+				300,
+				-287,
+				64
+			],
+			"icon": "doc.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m85",
+			"group": "other",
+			"world": "world",
+			"title": "Department of Hermit Permits, Main office",
+			"pos": [
+				505,
+				210,
+				64
+			],
+			"icon": "grian.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m86",
+			"group": "other",
+			"world": "world",
+			"title": "Shrine to Sal",
+			"pos": [
+				783,
+				-2174,
+				64
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m87",
+			"group": "other",
+			"world": "world",
+			"title": "inventory management is my passion :)",
+			"pos": [
+				0,
+				-1655,
+				64
+			],
+			"icon": "joe.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m88",
+			"group": "other",
+			"world": "world",
+			"title": "Hermit Post Co.",
+			"pos": [
+				-540,
+				-100,
+				64
+			],
+			"icon": "pearl.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m89",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's brewery",
+			"pos": [
+				-574,
+				741,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m90",
+			"group": "other",
+			"world": "world",
+			"title": "Xisuma's pixel art",
+			"pos": [
+				284,
+				-2435,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m91",
+			"group": "other",
+			"world": "world",
+			"title": "Original world spawn (0, 0)",
+			"pos": [
+				0,
+				0,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m92",
+			"group": "other",
+			"world": "world",
+			"title": "World spawn",
+			"pos": [
+				-456,
+				-104,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m93",
+			"group": "other",
+			"world": "world",
+			"title": "2024 Gamers' Outreach obelisk monument",
+			"pos": [
+				-925,
+				725,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m94",
+			"group": "other",
+			"world": "world",
+			"title": "2025 Gamers' Outreach bridge monument",
+			"pos": [
+				-1400,
+				-700,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m95",
+			"group": "other",
+			"world": "world",
+			"title": "Christmas tree",
+			"pos": [
+				393,
+				-73,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m96",
+			"group": "other",
+			"world": "world",
+			"title": "Department of Hermit Permits, Exile branch",
+			"pos": [
+				7,
+				-29999800,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m97",
+			"group": "other",
+			"world": "world",
+			"title": "Exile camp",
+			"pos": [
+				267,
+				-29999757,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m98",
+			"group": "other",
+			"world": "world",
+			"title": "Hermitcraft Fanart Gallery",
+			"pos": [
+				-358,
+				-154,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m99",
+			"group": "other",
+			"world": "world",
+			"title": "Magic Mountain volcano/void hole",
+			"pos": [
+				-670,
+				-485,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m100",
+			"group": "other",
+			"world": "world",
+			"title": "The Neighbo(u)rhood portal",
+			"pos": [
+				-296,
+				194,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m101",
+			"group": "other",
+			"world": "world",
+			"title": "POE headquarters",
+			"pos": [
+				37,
+				197,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		},
+		{
+			"id": "m102",
+			"group": "other",
+			"world": "world",
+			"title": "Shopping district portal",
+			"pos": [
+				180,
+				212,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Savirius"
+			]
+		}
+	]
+}

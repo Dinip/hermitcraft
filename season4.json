@@ -1,0 +1,766 @@
+{
+	"season": 4,
+	"updated": "2026-12-24T00:11:40.370Z",
+	"groups": [
+		{
+			"id": "bases",
+			"name": "Bases"
+		},
+		{
+			"id": "other",
+			"name": "Other"
+		}
+	],
+	"markers": [
+		{
+			"id": "m1",
+			"group": "bases",
+			"world": "world",
+			"title": "Biffa's Chest",
+			"pos": [
+				-1328,
+				1437,
+				64
+			],
+			"icon": "biffa.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m2",
+			"group": "bases",
+			"world": "world",
+			"title": "FalseLabs",
+			"pos": [
+				-1444,
+				-1480,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m3",
+			"group": "bases",
+			"world": "world",
+			"title": "FalseSymmetry's Jellyfish",
+			"pos": [
+				-1293,
+				815,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m4",
+			"group": "bases",
+			"world": "world",
+			"title": "GoodtimesWithScar's Frontier Outpost",
+			"pos": [
+				-1160,
+				835,
+				64
+			],
+			"icon": "scar.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m5",
+			"group": "bases",
+			"world": "world",
+			"title": "iJevin's Base",
+			"pos": [
+				-1660,
+				1133,
+				64
+			],
+			"icon": "ijevin.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m6",
+			"group": "bases",
+			"world": "world",
+			"title": "ImpulseSV's Mansion",
+			"pos": [
+				-1318,
+				941,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m7",
+			"group": "bases",
+			"world": "world",
+			"title": "Joe Hills' Adobe Base",
+			"pos": [
+				-1427,
+				1467,
+				64
+			],
+			"icon": "joe.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m8",
+			"group": "bases",
+			"world": "world",
+			"title": "Joe Hills",
+			"pos": [
+				-2370,
+				1937,
+				64
+			],
+			"icon": "joe.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m9",
+			"group": "bases",
+			"world": "world",
+			"title": "MumboJumbo's Drone",
+			"pos": [
+				-1445,
+				774,
+				64
+			],
+			"icon": "mumbo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m10",
+			"group": "bases",
+			"world": "world",
+			"title": "PythonGB's SeaTown",
+			"pos": [
+				-1040,
+				1245,
+				64
+			],
+			"icon": "python.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m11",
+			"group": "bases",
+			"world": "world",
+			"title": "Rendog's Lush Mesa",
+			"pos": [
+				-1303,
+				1110,
+				64
+			],
+			"icon": "rendog.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m12",
+			"group": "bases",
+			"world": "world",
+			"title": "TFC's Diamond",
+			"pos": [
+				-1370,
+				1131,
+				64
+			],
+			"icon": "tfc.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m13",
+			"group": "bases",
+			"world": "world",
+			"title": "TangoTek's Castle",
+			"pos": [
+				-1251,
+				1050,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m14",
+			"group": "bases",
+			"world": "world",
+			"title": "VintageBeef",
+			"pos": [
+				-1500,
+				1550,
+				64
+			],
+			"icon": "beef.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m15",
+			"group": "bases",
+			"world": "world",
+			"title": "Welsknight's 1st Base",
+			"pos": [
+				-1263,
+				1005,
+				64
+			],
+			"icon": "wels.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m16",
+			"group": "bases",
+			"world": "world",
+			"title": "Welsknight",
+			"pos": [
+				-2222,
+				1690,
+				64
+			],
+			"icon": "wels.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m17",
+			"group": "bases",
+			"world": "world",
+			"title": "Xisuma's 1st Base",
+			"pos": [
+				-1300,
+				1500,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m18",
+			"group": "bases",
+			"world": "world",
+			"title": "Xisuma's Octovoid",
+			"pos": [
+				-1200,
+				1656,
+				64
+			],
+			"icon": "xisuma.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m19",
+			"group": "bases",
+			"world": "world",
+			"title": "Zombiecleo's Tower",
+			"pos": [
+				-1300,
+				1360,
+				64
+			],
+			"icon": "cleo.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m20",
+			"group": "bases",
+			"world": "world",
+			"title": "Zueljin's House",
+			"pos": [
+				-1400,
+				1200,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m21",
+			"group": "bases",
+			"world": "world",
+			"title": "cubfan135's Red Lands",
+			"pos": [
+				-1235,
+				825,
+				64
+			],
+			"icon": "cub.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m22",
+			"group": "bases",
+			"world": "world",
+			"title": "iskall85's Mineshaft",
+			"pos": [
+				-1240,
+				965,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m23",
+			"group": "bases",
+			"world": "world",
+			"title": "xbCrafted's House",
+			"pos": [
+				-1365,
+				883,
+				64
+			],
+			"icon": "xb.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m24",
+			"group": "other",
+			"world": "world",
+			"title": "5K Club",
+			"pos": [
+				-1075,
+				650,
+				64
+			],
+			"icon": "cub.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m25",
+			"group": "other",
+			"world": "world",
+			"title": "Beef's Island",
+			"pos": [
+				-9500,
+				-6100,
+				64
+			],
+			"icon": "beef.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m26",
+			"group": "other",
+			"world": "world",
+			"title": "Biffa's Mining Outpost",
+			"pos": [
+				-1710,
+				1875,
+				64
+			],
+			"icon": "biffa.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m27",
+			"group": "other",
+			"world": "world",
+			"title": "Birchfellas HQ",
+			"pos": [
+				-162,
+				-271,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m28",
+			"group": "other",
+			"world": "world",
+			"title": "Crashsite",
+			"pos": [
+				-1420,
+				15,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m29",
+			"group": "other",
+			"world": "world",
+			"title": "Dangland",
+			"pos": [
+				-870,
+				1224,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m30",
+			"group": "other",
+			"world": "world",
+			"title": "Deathstar",
+			"pos": [
+				-910,
+				1010,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m31",
+			"group": "other",
+			"world": "world",
+			"title": "Etho's Fat Princess Game",
+			"pos": [
+				-580,
+				1340,
+				64
+			],
+			"icon": "etho.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m32",
+			"group": "other",
+			"world": "world",
+			"title": "False's Ink Farm",
+			"pos": [
+				-420,
+				1730,
+				64
+			],
+			"icon": "false.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m33",
+			"group": "other",
+			"world": "world",
+			"title": "Ice Tray",
+			"pos": [
+				110,
+				-410,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m34",
+			"group": "other",
+			"world": "world",
+			"title": "Impulse's private Village",
+			"pos": [
+				-278,
+				1610,
+				64
+			],
+			"icon": "impulse.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m35",
+			"group": "other",
+			"world": "world",
+			"title": "Iron Titan",
+			"pos": [
+				-1142,
+				2150,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m36",
+			"group": "other",
+			"world": "world",
+			"title": "Passive Mob Farm",
+			"pos": [
+				-3070,
+				3015,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m37",
+			"group": "other",
+			"world": "world",
+			"title": "Rooster Booster",
+			"pos": [
+				-760,
+				1070,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m38",
+			"group": "other",
+			"world": "world",
+			"title": "Sheep Farm",
+			"pos": [
+				-960,
+				798,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m39",
+			"group": "other",
+			"world": "world",
+			"title": "Some Farm",
+			"pos": [
+				-75,
+				873,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m40",
+			"group": "other",
+			"world": "world",
+			"title": "Super Chunk",
+			"pos": [
+				-1415,
+				1000,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m41",
+			"group": "other",
+			"world": "world",
+			"title": "Terracotta Army",
+			"pos": [
+				-2560,
+				1650,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m42",
+			"group": "other",
+			"world": "world",
+			"title": "Volcano Biome",
+			"pos": [
+				-1122,
+				650,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m43",
+			"group": "other",
+			"world": "world",
+			"title": "Wel's Elven Stuff",
+			"pos": [
+				-1988,
+				1500,
+				64
+			],
+			"icon": "wels.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m44",
+			"group": "other",
+			"world": "world",
+			"title": "X-Mas Village",
+			"pos": [
+				-1788,
+				1383,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m45",
+			"group": "other",
+			"world": "world",
+			"title": "Charged Creeper Farm",
+			"pos": [
+				-1150,
+				128,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m46",
+			"group": "other",
+			"world": "world",
+			"title": "iskall's Cave",
+			"pos": [
+				-2230,
+				785,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m47",
+			"group": "other",
+			"world": "world",
+			"title": "iskall's Graveyard",
+			"pos": [
+				-2080,
+				757,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m48",
+			"group": "other",
+			"world": "world",
+			"title": "iskall's Diorite Pixelart",
+			"pos": [
+				-250,
+				-370,
+				64
+			],
+			"icon": "iskall.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m49",
+			"group": "other",
+			"world": "world",
+			"title": "Tango's Triple Spawner",
+			"pos": [
+				-1079,
+				1160,
+				64
+			],
+			"icon": "tango.png",
+			"by": [
+				"Dinip"
+			]
+		},
+		{
+			"id": "m50",
+			"group": "other",
+			"world": "world",
+			"title": "MobaLisa",
+			"pos": [
+				1940,
+				-630,
+				64
+			],
+			"icon": "poi.png",
+			"by": [
+				"Agent-Theta"
+			]
+		}
+	]
+}
